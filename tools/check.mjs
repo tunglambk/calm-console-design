@@ -37,8 +37,10 @@ const DERIVED_FILES = [
   'references/review.md',
   'references/deslop.md',
   'references/design-file.md',
-  'assets/DESIGN.template.md',
+  'references/console-patterns.md',
 ];
+// Not listed: assets/DESIGN.template.md. It adapts only MIT material (covered by NOTICE.md) and is
+// copied into users' projects, where an attribution line would not belong.
 
 const MEDIA_EXT = new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.mp4', '.mov', '.webm']);
 const ALLOWED_EXT = new Set([
@@ -234,6 +236,12 @@ function checkSkill(files) {
   const lineCount = text.replace(/\n$/, '').split('\n').length;
   if (lineCount > LIMITS.skillLines) error(`${lineCount} lines (max ${LIMITS.skillLines})`, skillFile);
   if (text.length > LIMITS.skillChars) error(`${text.length} characters (max ${LIMITS.skillChars})`, skillFile);
+
+  // Every reference routed from SKILL.md should exist (warning while content is being written).
+  const routed = new Set([...text.matchAll(/references\/([A-Za-z0-9._-]+\.md)/g)].map((m) => m[1]));
+  for (const ref of routed) {
+    if (!existsSync(join(ROOT, SKILL_DIR, 'references', ref))) warn(`routes to references/${ref}, which does not exist yet`, skillFile);
+  }
 
   // References: one level deep, each one routed from SKILL.md, no reference-to-reference links.
   const refDir = join(ROOT, SKILL_DIR, 'references');

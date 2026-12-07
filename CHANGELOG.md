@@ -7,4 +7,15 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Added
 
 - Repository scaffold: Claude Code plugin manifest and marketplace, Agent Skills folder, licenses and notices, CI checks.
-- Placeholder skill with final frontmatter. The full guidance arrives in later versions.
+- `SKILL.md`: scope, mode routing (build, edit, review, deslop, verify, design file), project-first reading order, intent, plan-before-code for new screens, rules that always apply, handoff, and a self-check for generic output.
+- References adapted from interface-design and frontend-design: `foundations.md` (hierarchy, type, color and tokens, density, depth, controls, polish, motion, CSS conflicts), `writing.md` (interface copy), `review.md` (five-step review with lenses, severity, and an approval bar), `deslop.md` (two-pass cleanup), `design-file.md` (reading and saving decisions in `DESIGN.md`).
+- `assets/DESIGN.template.md`, which passes the open DESIGN.md format's linter.
+- New references: `console-patterns.md` (tables, detail pages, status and lifecycle, forms, destructive actions, logs, permissions, localization, settings, overviews and quotas, navigation, feedback, loading), `api-contract.md` (display only what the API returns, error mapping, mocks from the contract, boundary rules), `accessibility.md` (a measurable minimum aligned with WCAG 2.2 AA), `visual-check.md` (desktop and phone screenshots with the tools at hand, or an explicit "not visually verified").
+
+### Changed from the sources
+
+- Target size follows WCAG 2.2 AA (24 by 24 CSS px); the 44px figure is the AAA criterion.
+- Text tiers must each meet contrast; only disabled text is exempt.
+- No entrance or staggered animation on data; one duration range for all transitions.
+- Consistency within a product replaces "no two interfaces should look the same"; the "another AI would produce the same output" bar is dropped.
+- Monospace for IDs, hashes, URIs, and logs is no longer treated as a sign of generated UI.
