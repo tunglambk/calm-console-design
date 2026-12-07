@@ -1,0 +1,17 @@
+/* Design tokens. Components use these through the Tailwind theme in index.css. */
+:root {
+  --color-canvas: #f7f8fa;
+  --color-surface: #ffffff;
+  --color-surface-sunken: #f1f3f6;
+  --color-border: rgba(15, 23, 42, 0.1);
+  --color-text: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-tertiary: #5b6474;
+  --color-accent: #2f5bd3;
+  --color-accent-contrast: #ffffff;
+  --color-success: #1f7a4d;
+  --color-warning: #9a5b00;
+  --color-danger: #b42318;
+  --radius-control: 6px;
+  --radius-panel: 8px;
+}

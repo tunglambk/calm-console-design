@@ -1,0 +1,50 @@
+{
+  "data": [
+    {
+      "id": "usr_01",
+      "name": "Jonas Weber",
+      "email": "jonas.weber@example.com",
+      "role": "owner",
+      "joined_at": "2025-03-11T10:00:00Z",
+      "last_active_at": "2026-12-07T06:12:00Z",
+      "mfa_enabled": true
+    },
+    {
+      "id": "usr_02",
+      "name": "Mira Okafor",
+      "email": "mira@example.com",
+      "role": "admin",
+      "joined_at": "2025-06-02T08:30:00Z",
+      "last_active_at": "2026-12-07T07:01:00Z",
+      "mfa_enabled": true
+    },
+    {
+      "id": "usr_03",
+      "name": "Nguy\u1ec5n Th\u1ecb Ph\u01b0\u01a1ng Th\u1ea3o",
+      "email": "thao.nguyen@example.com",
+      "role": "member",
+      "joined_at": "2026-01-20T02:15:00Z",
+      "last_active_at": "2026-12-05T09:40:00Z",
+      "mfa_enabled": false
+    },
+    {
+      "id": "usr_04",
+      "name": "Lan Pham",
+      "email": "lan@example.com",
+      "role": "viewer",
+      "joined_at": "2026-09-01T03:00:00Z",
+      "last_active_at": null,
+      "mfa_enabled": false
+    },
+    {
+      "id": "usr_05",
+      "name": "Alexandra Konstantinopoulou-Richardson",
+      "email": "alexandra.konstantinopoulou-richardson@example.com",
+      "role": "member",
+      "joined_at": "2026-11-28T14:00:00Z",
+      "last_active_at": "2026-11-29T16:22:00Z",
+      "mfa_enabled": true
+    }
+  ],
+  "next_cursor": null
+}

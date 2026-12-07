@@ -1,0 +1,11 @@
+{
+  "id": "usr_02",
+  "email": "mira@example.com",
+  "role": "admin",
+  "permissions": [
+    "members.read",
+    "members.invite",
+    "members.remove",
+    "members.change_role"
+  ]
+}

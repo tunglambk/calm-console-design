@@ -1,0 +1,51 @@
+openapi: 3.1.0
+info:
+  title: Jobs API (excerpt)
+  version: 1.0.0
+paths:
+  /jobs:
+    get:
+      summary: List jobs, newest first. Supports ?status= filtering.
+      responses:
+        '200':
+          description: A page of jobs
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { type: array, items: { $ref: '#/components/schemas/Job' } }
+  /jobs/{id}/logs:
+    get:
+      summary: The last 1000 log lines
+      responses:
+        '200':
+          description: When the log is longer than 1000 lines, truncated is true.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  lines: { type: array, items: { type: object, properties: { ts: { type: string }, level: { type: string }, message: { type: string } } } }
+                  truncated: { type: boolean }
+                  total_lines: { type: integer }
+  /jobs/{id}/cancel:
+    post:
+      responses:
+        '202': { description: Cancellation requested }
+        '409':
+          description: The job has already finished
+          content: { application/json: { example: { error: { code: job_already_finished, message: Job already finished } } } }
+components:
+  schemas:
+    Job:
+      type: object
+      properties:
+        id: { type: string }
+        name: { type: string }
+        type: { type: string, enum: [export, import] }
+        status: { type: string, description: New values may be added, enum: [queued, running, succeeded, failed, canceled] }
+        created_at: { type: string, format: date-time }
+        created_by: { type: string }
+        progress: { type: [object, 'null'], properties: { done: { type: integer }, total: { type: integer }, unit: { type: string } } }
+        internal_cost_center: { type: string, x-internal: true, description: Internal; never show to customers. }

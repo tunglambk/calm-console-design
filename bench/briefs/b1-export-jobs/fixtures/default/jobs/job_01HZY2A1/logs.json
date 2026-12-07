@@ -1,0 +1,1506 @@
+{
+ "lines": [
+  {
+   "ts": "2026-12-07T07:12:56.700Z",
+   "level": "info",
+   "message": "Wrote batch 4915 (38,884 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:56.880Z",
+   "level": "info",
+   "message": "Wrote batch 4916 (38,892 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:57.060Z",
+   "level": "info",
+   "message": "Wrote batch 4917 (38,900 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:57.240Z",
+   "level": "info",
+   "message": "Wrote batch 4918 (38,908 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:57.420Z",
+   "level": "info",
+   "message": "Wrote batch 4919 (38,916 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:57.600Z",
+   "level": "info",
+   "message": "Wrote batch 4920 (38,924 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:57.780Z",
+   "level": "info",
+   "message": "Wrote batch 4921 (38,932 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:57.960Z",
+   "level": "info",
+   "message": "Wrote batch 4922 (38,940 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:58.140Z",
+   "level": "info",
+   "message": "Wrote batch 4923 (38,948 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:58.320Z",
+   "level": "info",
+   "message": "Wrote batch 4924 (38,956 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:58.500Z",
+   "level": "info",
+   "message": "Wrote batch 4925 (38,964 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:58.680Z",
+   "level": "info",
+   "message": "Wrote batch 4926 (38,972 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:58.860Z",
+   "level": "info",
+   "message": "Wrote batch 4927 (38,979 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:59.040Z",
+   "level": "info",
+   "message": "Wrote batch 4928 (38,987 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:59.220Z",
+   "level": "info",
+   "message": "Wrote batch 4929 (38,995 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:59.400Z",
+   "level": "info",
+   "message": "Wrote batch 4930 (39,003 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:59.580Z",
+   "level": "info",
+   "message": "Wrote batch 4931 (39,011 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:59.760Z",
+   "level": "info",
+   "message": "Wrote batch 4932 (39,019 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:12:59.940Z",
+   "level": "info",
+   "message": "Wrote batch 4933 (39,027 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:00.120Z",
+   "level": "info",
+   "message": "Wrote batch 4934 (39,035 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:00.300Z",
+   "level": "info",
+   "message": "Wrote batch 4935 (39,043 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:00.480Z",
+   "level": "info",
+   "message": "Wrote batch 4936 (39,051 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:00.660Z",
+   "level": "info",
+   "message": "Wrote batch 4937 (39,059 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:00.840Z",
+   "level": "info",
+   "message": "Wrote batch 4938 (39,066 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:01.020Z",
+   "level": "info",
+   "message": "Wrote batch 4939 (39,074 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:01.200Z",
+   "level": "info",
+   "message": "Wrote batch 4940 (39,082 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:01.380Z",
+   "level": "info",
+   "message": "Wrote batch 4941 (39,090 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:01.560Z",
+   "level": "info",
+   "message": "Wrote batch 4942 (39,098 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:01.740Z",
+   "level": "info",
+   "message": "Wrote batch 4943 (39,106 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:01.920Z",
+   "level": "info",
+   "message": "Wrote batch 4944 (39,114 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:02.100Z",
+   "level": "info",
+   "message": "Wrote batch 4945 (39,122 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:02.280Z",
+   "level": "info",
+   "message": "Wrote batch 4946 (39,130 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:02.460Z",
+   "level": "warn",
+   "message": "Slow response from storage (attempt 2): \u001b[33mretrying\u001b[0m"
+  },
+  {
+   "ts": "2026-12-07T07:13:02.640Z",
+   "level": "info",
+   "message": "Wrote batch 4948 (39,146 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:02.820Z",
+   "level": "info",
+   "message": "Wrote batch 4949 (39,153 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:03.000Z",
+   "level": "info",
+   "message": "Wrote batch 4950 (39,161 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:03.180Z",
+   "level": "info",
+   "message": "Wrote batch 4951 (39,169 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:03.360Z",
+   "level": "info",
+   "message": "Wrote batch 4952 (39,177 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:03.540Z",
+   "level": "info",
+   "message": "Wrote batch 4953 (39,185 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:03.720Z",
+   "level": "info",
+   "message": "Wrote batch 4954 (39,193 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:03.900Z",
+   "level": "info",
+   "message": "Wrote batch 4955 (39,201 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:04.080Z",
+   "level": "info",
+   "message": "Wrote batch 4956 (39,209 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:04.260Z",
+   "level": "info",
+   "message": "Wrote batch 4957 (39,217 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:04.440Z",
+   "level": "info",
+   "message": "Wrote batch 4958 (39,225 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:04.620Z",
+   "level": "info",
+   "message": "Wrote batch 4959 (39,233 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:04.800Z",
+   "level": "info",
+   "message": "Wrote batch 4960 (39,241 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:04.980Z",
+   "level": "info",
+   "message": "Wrote batch 4961 (39,248 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:05.160Z",
+   "level": "info",
+   "message": "Wrote batch 4962 (39,256 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:05.340Z",
+   "level": "info",
+   "message": "Wrote batch 4963 (39,264 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:05.520Z",
+   "level": "info",
+   "message": "Wrote batch 4964 (39,272 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:05.700Z",
+   "level": "info",
+   "message": "Wrote batch 4965 (39,280 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:05.880Z",
+   "level": "info",
+   "message": "Wrote batch 4966 (39,288 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:06.060Z",
+   "level": "info",
+   "message": "Wrote batch 4967 (39,296 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:06.240Z",
+   "level": "info",
+   "message": "Wrote batch 4968 (39,304 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:06.420Z",
+   "level": "info",
+   "message": "Wrote batch 4969 (39,312 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:06.600Z",
+   "level": "info",
+   "message": "Wrote batch 4970 (39,320 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:06.780Z",
+   "level": "info",
+   "message": "Wrote batch 4971 (39,328 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:06.960Z",
+   "level": "info",
+   "message": "Wrote batch 4972 (39,335 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:07.140Z",
+   "level": "info",
+   "message": "Wrote batch 4973 (39,343 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:07.320Z",
+   "level": "info",
+   "message": "Wrote batch 4974 (39,351 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:07.500Z",
+   "level": "info",
+   "message": "Wrote batch 4975 (39,359 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:07.680Z",
+   "level": "info",
+   "message": "Wrote batch 4976 (39,367 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:07.860Z",
+   "level": "info",
+   "message": "Wrote batch 4977 (39,375 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:08.040Z",
+   "level": "info",
+   "message": "Wrote batch 4978 (39,383 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:08.220Z",
+   "level": "info",
+   "message": "Wrote batch 4979 (39,391 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:08.400Z",
+   "level": "info",
+   "message": "Wrote batch 4980 (39,399 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:08.580Z",
+   "level": "info",
+   "message": "Wrote batch 4981 (39,407 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:08.760Z",
+   "level": "info",
+   "message": "Wrote batch 4982 (39,415 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:08.940Z",
+   "level": "info",
+   "message": "Wrote batch 4983 (39,422 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:09.120Z",
+   "level": "info",
+   "message": "Wrote batch 4984 (39,430 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:09.300Z",
+   "level": "info",
+   "message": "Wrote batch 4985 (39,438 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:09.480Z",
+   "level": "info",
+   "message": "Wrote batch 4986 (39,446 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:09.660Z",
+   "level": "info",
+   "message": "Wrote batch 4987 (39,454 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:09.840Z",
+   "level": "info",
+   "message": "Wrote batch 4988 (39,462 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:10.020Z",
+   "level": "info",
+   "message": "Wrote batch 4989 (39,470 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:10.200Z",
+   "level": "info",
+   "message": "Wrote batch 4990 (39,478 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:10.380Z",
+   "level": "info",
+   "message": "Wrote batch 4991 (39,486 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:10.560Z",
+   "level": "info",
+   "message": "Wrote batch 4992 (39,494 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:10.740Z",
+   "level": "info",
+   "message": "Wrote batch 4993 (39,502 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:10.920Z",
+   "level": "info",
+   "message": "Wrote batch 4994 (39,509 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:11.100Z",
+   "level": "info",
+   "message": "Wrote batch 4995 (39,517 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:11.280Z",
+   "level": "info",
+   "message": "Wrote batch 4996 (39,525 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:11.460Z",
+   "level": "info",
+   "message": "Wrote batch 4997 (39,533 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:11.640Z",
+   "level": "info",
+   "message": "Wrote batch 4998 (39,541 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:11.820Z",
+   "level": "info",
+   "message": "Wrote batch 4999 (39,549 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:12.000Z",
+   "level": "info",
+   "message": "Wrote batch 5000 (39,557 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:12.180Z",
+   "level": "info",
+   "message": "Wrote batch 5001 (39,565 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:12.360Z",
+   "level": "info",
+   "message": "Wrote batch 5002 (39,573 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:12.540Z",
+   "level": "info",
+   "message": "Wrote batch 5003 (39,581 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:12.720Z",
+   "level": "info",
+   "message": "Wrote batch 5004 (39,589 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:12.900Z",
+   "level": "info",
+   "message": "Wrote batch 5005 (39,597 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:13.080Z",
+   "level": "info",
+   "message": "Wrote batch 5006 (39,604 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:13.260Z",
+   "level": "info",
+   "message": "Wrote batch 5007 (39,612 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:13.440Z",
+   "level": "info",
+   "message": "Wrote batch 5008 (39,620 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:13.620Z",
+   "level": "info",
+   "message": "Wrote batch 5009 (39,628 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:13.800Z",
+   "level": "info",
+   "message": "Wrote batch 5010 (39,636 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:13.980Z",
+   "level": "info",
+   "message": "Wrote batch 5011 (39,644 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:14.160Z",
+   "level": "info",
+   "message": "Wrote batch 5012 (39,652 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:14.340Z",
+   "level": "info",
+   "message": "Wrote batch 5013 (39,660 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:14.520Z",
+   "level": "info",
+   "message": "Wrote batch 5014 (39,668 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:14.700Z",
+   "level": "info",
+   "message": "Wrote batch 5015 (39,676 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:14.880Z",
+   "level": "info",
+   "message": "Wrote batch 5016 (39,684 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:15.060Z",
+   "level": "info",
+   "message": "Wrote batch 5017 (39,691 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:15.240Z",
+   "level": "info",
+   "message": "Wrote batch 5018 (39,699 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:15.420Z",
+   "level": "info",
+   "message": "Wrote batch 5019 (39,707 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:15.600Z",
+   "level": "info",
+   "message": "Wrote batch 5020 (39,715 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:15.780Z",
+   "level": "info",
+   "message": "Wrote batch 5021 (39,723 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:15.960Z",
+   "level": "info",
+   "message": "Wrote batch 5022 (39,731 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:16.140Z",
+   "level": "info",
+   "message": "Wrote batch 5023 (39,739 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:16.320Z",
+   "level": "info",
+   "message": "Wrote batch 5024 (39,747 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:16.500Z",
+   "level": "info",
+   "message": "Wrote batch 5025 (39,755 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:16.680Z",
+   "level": "info",
+   "message": "Wrote batch 5026 (39,763 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:16.860Z",
+   "level": "info",
+   "message": "Wrote batch 5027 (39,771 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:17.040Z",
+   "level": "info",
+   "message": "Wrote batch 5028 (39,778 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:17.220Z",
+   "level": "info",
+   "message": "Wrote batch 5029 (39,786 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:17.400Z",
+   "level": "info",
+   "message": "Wrote batch 5030 (39,794 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:17.580Z",
+   "level": "info",
+   "message": "Wrote batch 5031 (39,802 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:17.760Z",
+   "level": "info",
+   "message": "Wrote batch 5032 (39,810 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:17.940Z",
+   "level": "info",
+   "message": "Wrote batch 5033 (39,818 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:18.120Z",
+   "level": "info",
+   "message": "Wrote batch 5034 (39,826 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:18.300Z",
+   "level": "info",
+   "message": "Wrote batch 5035 (39,834 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:18.480Z",
+   "level": "info",
+   "message": "Wrote batch 5036 (39,842 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:18.660Z",
+   "level": "info",
+   "message": "Wrote batch 5037 (39,850 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:18.840Z",
+   "level": "info",
+   "message": "Wrote batch 5038 (39,858 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:19.020Z",
+   "level": "info",
+   "message": "Wrote batch 5039 (39,866 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:19.200Z",
+   "level": "info",
+   "message": "Wrote batch 5040 (39,873 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:19.380Z",
+   "level": "info",
+   "message": "Wrote batch 5041 (39,881 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:19.560Z",
+   "level": "info",
+   "message": "Wrote batch 5042 (39,889 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:19.740Z",
+   "level": "info",
+   "message": "Wrote batch 5043 (39,897 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:19.920Z",
+   "level": "warn",
+   "message": "Slow response from storage (attempt 2): \u001b[33mretrying\u001b[0m"
+  },
+  {
+   "ts": "2026-12-07T07:13:20.100Z",
+   "level": "info",
+   "message": "Wrote batch 5045 (39,913 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:20.280Z",
+   "level": "info",
+   "message": "Wrote batch 5046 (39,921 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:20.460Z",
+   "level": "info",
+   "message": "Wrote batch 5047 (39,929 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:20.640Z",
+   "level": "info",
+   "message": "Wrote batch 5048 (39,937 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:20.820Z",
+   "level": "info",
+   "message": "Wrote batch 5049 (39,945 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:21.000Z",
+   "level": "info",
+   "message": "Wrote batch 5050 (39,953 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:21.180Z",
+   "level": "info",
+   "message": "Wrote batch 5051 (39,960 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:21.360Z",
+   "level": "info",
+   "message": "Wrote batch 5052 (39,968 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:21.540Z",
+   "level": "info",
+   "message": "Wrote batch 5053 (39,976 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:21.720Z",
+   "level": "info",
+   "message": "Wrote batch 5054 (39,984 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:21.900Z",
+   "level": "info",
+   "message": "Wrote batch 5055 (39,992 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:22.080Z",
+   "level": "info",
+   "message": "Wrote batch 5056 (40,000 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:22.260Z",
+   "level": "info",
+   "message": "Wrote batch 5057 (40,008 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:22.440Z",
+   "level": "info",
+   "message": "Wrote batch 5058 (40,016 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:22.620Z",
+   "level": "info",
+   "message": "Wrote batch 5059 (40,024 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:22.800Z",
+   "level": "info",
+   "message": "Wrote batch 5060 (40,032 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:22.980Z",
+   "level": "info",
+   "message": "Wrote batch 5061 (40,040 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:23.160Z",
+   "level": "info",
+   "message": "Wrote batch 5062 (40,047 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:23.340Z",
+   "level": "info",
+   "message": "Wrote batch 5063 (40,055 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:23.520Z",
+   "level": "info",
+   "message": "Wrote batch 5064 (40,063 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:23.700Z",
+   "level": "info",
+   "message": "Wrote batch 5065 (40,071 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:23.880Z",
+   "level": "info",
+   "message": "Wrote batch 5066 (40,079 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:24.060Z",
+   "level": "info",
+   "message": "Wrote batch 5067 (40,087 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:24.240Z",
+   "level": "info",
+   "message": "Wrote batch 5068 (40,095 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:24.420Z",
+   "level": "info",
+   "message": "Wrote batch 5069 (40,103 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:24.600Z",
+   "level": "info",
+   "message": "Wrote batch 5070 (40,111 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:24.780Z",
+   "level": "info",
+   "message": "Wrote batch 5071 (40,119 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:24.960Z",
+   "level": "info",
+   "message": "Wrote batch 5072 (40,127 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:25.140Z",
+   "level": "info",
+   "message": "Wrote batch 5073 (40,134 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:25.320Z",
+   "level": "info",
+   "message": "Wrote batch 5074 (40,142 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:25.500Z",
+   "level": "info",
+   "message": "Wrote batch 5075 (40,150 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:25.680Z",
+   "level": "info",
+   "message": "Wrote batch 5076 (40,158 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:25.860Z",
+   "level": "info",
+   "message": "Wrote batch 5077 (40,166 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:26.040Z",
+   "level": "info",
+   "message": "Wrote batch 5078 (40,174 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:26.220Z",
+   "level": "info",
+   "message": "Wrote batch 5079 (40,182 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:26.400Z",
+   "level": "info",
+   "message": "Wrote batch 5080 (40,190 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:26.580Z",
+   "level": "info",
+   "message": "Wrote batch 5081 (40,198 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:26.760Z",
+   "level": "info",
+   "message": "Wrote batch 5082 (40,206 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:26.940Z",
+   "level": "info",
+   "message": "Wrote batch 5083 (40,214 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:27.120Z",
+   "level": "info",
+   "message": "Wrote batch 5084 (40,222 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:27.300Z",
+   "level": "info",
+   "message": "Wrote batch 5085 (40,229 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:27.480Z",
+   "level": "info",
+   "message": "Wrote batch 5086 (40,237 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:27.660Z",
+   "level": "info",
+   "message": "Wrote batch 5087 (40,245 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:27.840Z",
+   "level": "info",
+   "message": "Wrote batch 5088 (40,253 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:28.020Z",
+   "level": "info",
+   "message": "Wrote batch 5089 (40,261 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:28.200Z",
+   "level": "info",
+   "message": "Wrote batch 5090 (40,269 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:28.380Z",
+   "level": "info",
+   "message": "Wrote batch 5091 (40,277 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:28.560Z",
+   "level": "info",
+   "message": "Wrote batch 5092 (40,285 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:28.740Z",
+   "level": "info",
+   "message": "Wrote batch 5093 (40,293 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:28.920Z",
+   "level": "info",
+   "message": "Wrote batch 5094 (40,301 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:29.100Z",
+   "level": "info",
+   "message": "Wrote batch 5095 (40,309 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:29.280Z",
+   "level": "info",
+   "message": "Wrote batch 5096 (40,316 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:29.460Z",
+   "level": "info",
+   "message": "Wrote batch 5097 (40,324 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:29.640Z",
+   "level": "info",
+   "message": "Wrote batch 5098 (40,332 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:29.820Z",
+   "level": "info",
+   "message": "Wrote batch 5099 (40,340 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:30.000Z",
+   "level": "info",
+   "message": "Wrote batch 5100 (40,348 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:30.180Z",
+   "level": "info",
+   "message": "Wrote batch 5101 (40,356 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:30.360Z",
+   "level": "info",
+   "message": "Wrote batch 5102 (40,364 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:30.540Z",
+   "level": "info",
+   "message": "Wrote batch 5103 (40,372 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:30.720Z",
+   "level": "info",
+   "message": "Wrote batch 5104 (40,380 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:30.900Z",
+   "level": "info",
+   "message": "Wrote batch 5105 (40,388 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:31.080Z",
+   "level": "info",
+   "message": "Wrote batch 5106 (40,396 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:31.260Z",
+   "level": "info",
+   "message": "Wrote batch 5107 (40,403 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:31.440Z",
+   "level": "info",
+   "message": "Wrote batch 5108 (40,411 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:31.620Z",
+   "level": "info",
+   "message": "Wrote batch 5109 (40,419 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:31.800Z",
+   "level": "info",
+   "message": "Wrote batch 5110 (40,427 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:31.980Z",
+   "level": "info",
+   "message": "Wrote batch 5111 (40,435 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:32.160Z",
+   "level": "info",
+   "message": "Wrote batch 5112 (40,443 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:32.340Z",
+   "level": "info",
+   "message": "Wrote batch 5113 (40,451 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:32.520Z",
+   "level": "info",
+   "message": "Wrote batch 5114 (40,459 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:32.700Z",
+   "level": "info",
+   "message": "Wrote batch 5115 (40,467 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:32.880Z",
+   "level": "info",
+   "message": "Wrote batch 5116 (40,475 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:33.060Z",
+   "level": "info",
+   "message": "Wrote batch 5117 (40,483 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:33.240Z",
+   "level": "info",
+   "message": "Wrote batch 5118 (40,491 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:33.420Z",
+   "level": "info",
+   "message": "Wrote batch 5119 (40,498 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:33.600Z",
+   "level": "info",
+   "message": "Wrote batch 5120 (40,506 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:33.780Z",
+   "level": "info",
+   "message": "Wrote batch 5121 (40,514 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:33.960Z",
+   "level": "info",
+   "message": "Wrote batch 5122 (40,522 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:34.140Z",
+   "level": "info",
+   "message": "Wrote batch 5123 (40,530 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:34.320Z",
+   "level": "info",
+   "message": "Wrote batch 5124 (40,538 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:34.500Z",
+   "level": "info",
+   "message": "Wrote batch 5125 (40,546 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:34.680Z",
+   "level": "info",
+   "message": "Wrote batch 5126 (40,554 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:34.860Z",
+   "level": "info",
+   "message": "Wrote batch 5127 (40,562 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:35.040Z",
+   "level": "info",
+   "message": "Wrote batch 5128 (40,570 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:35.220Z",
+   "level": "info",
+   "message": "Wrote batch 5129 (40,578 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:35.400Z",
+   "level": "info",
+   "message": "Wrote batch 5130 (40,585 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:35.580Z",
+   "level": "info",
+   "message": "Wrote batch 5131 (40,593 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:35.760Z",
+   "level": "info",
+   "message": "Wrote batch 5132 (40,601 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:35.940Z",
+   "level": "info",
+   "message": "Wrote batch 5133 (40,609 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:36.120Z",
+   "level": "info",
+   "message": "Wrote batch 5134 (40,617 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:36.300Z",
+   "level": "info",
+   "message": "Wrote batch 5135 (40,625 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:36.480Z",
+   "level": "info",
+   "message": "Wrote batch 5136 (40,633 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:36.660Z",
+   "level": "info",
+   "message": "Wrote batch 5137 (40,641 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:36.840Z",
+   "level": "info",
+   "message": "Wrote batch 5138 (40,649 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:37.020Z",
+   "level": "info",
+   "message": "Wrote batch 5139 (40,657 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:37.200Z",
+   "level": "info",
+   "message": "Wrote batch 5140 (40,665 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:37.380Z",
+   "level": "warn",
+   "message": "Slow response from storage (attempt 2): \u001b[33mretrying\u001b[0m"
+  },
+  {
+   "ts": "2026-12-07T07:13:37.560Z",
+   "level": "info",
+   "message": "Wrote batch 5142 (40,680 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:37.740Z",
+   "level": "info",
+   "message": "Wrote batch 5143 (40,688 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:37.920Z",
+   "level": "info",
+   "message": "Wrote batch 5144 (40,696 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:38.100Z",
+   "level": "info",
+   "message": "Wrote batch 5145 (40,704 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:38.280Z",
+   "level": "info",
+   "message": "Wrote batch 5146 (40,712 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:38.460Z",
+   "level": "info",
+   "message": "Wrote batch 5147 (40,720 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:38.640Z",
+   "level": "info",
+   "message": "Wrote batch 5148 (40,728 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:38.820Z",
+   "level": "info",
+   "message": "Wrote batch 5149 (40,736 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:39.000Z",
+   "level": "info",
+   "message": "Wrote batch 5150 (40,744 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:39.180Z",
+   "level": "info",
+   "message": "Wrote batch 5151 (40,752 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:39.360Z",
+   "level": "info",
+   "message": "Wrote batch 5152 (40,759 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:39.540Z",
+   "level": "info",
+   "message": "Wrote batch 5153 (40,767 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:39.720Z",
+   "level": "info",
+   "message": "Wrote batch 5154 (40,775 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:39.900Z",
+   "level": "info",
+   "message": "Wrote batch 5155 (40,783 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:40.080Z",
+   "level": "info",
+   "message": "Wrote batch 5156 (40,791 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:40.260Z",
+   "level": "info",
+   "message": "Wrote batch 5157 (40,799 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:40.440Z",
+   "level": "info",
+   "message": "Wrote batch 5158 (40,807 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:40.620Z",
+   "level": "info",
+   "message": "Wrote batch 5159 (40,815 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:40.800Z",
+   "level": "info",
+   "message": "Wrote batch 5160 (40,823 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:40.980Z",
+   "level": "info",
+   "message": "Wrote batch 5161 (40,831 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:41.160Z",
+   "level": "info",
+   "message": "Wrote batch 5162 (40,839 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:41.340Z",
+   "level": "info",
+   "message": "Wrote batch 5163 (40,847 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:41.520Z",
+   "level": "info",
+   "message": "Wrote batch 5164 (40,854 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:41.700Z",
+   "level": "info",
+   "message": "Wrote batch 5165 (40,862 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:41.880Z",
+   "level": "info",
+   "message": "Wrote batch 5166 (40,870 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:42.060Z",
+   "level": "info",
+   "message": "Wrote batch 5167 (40,878 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:42.240Z",
+   "level": "info",
+   "message": "Wrote batch 5168 (40,886 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:42.420Z",
+   "level": "info",
+   "message": "Wrote batch 5169 (40,894 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:42.600Z",
+   "level": "info",
+   "message": "Wrote batch 5170 (40,902 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:42.780Z",
+   "level": "info",
+   "message": "Wrote batch 5171 (40,910 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:42.960Z",
+   "level": "info",
+   "message": "Wrote batch 5172 (40,918 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:43.140Z",
+   "level": "info",
+   "message": "Wrote batch 5173 (40,926 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:43.320Z",
+   "level": "info",
+   "message": "Wrote batch 5174 (40,934 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:43.500Z",
+   "level": "info",
+   "message": "Wrote batch 5175 (40,941 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:43.680Z",
+   "level": "info",
+   "message": "Wrote batch 5176 (40,949 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:43.860Z",
+   "level": "info",
+   "message": "Wrote batch 5177 (40,957 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:44.040Z",
+   "level": "info",
+   "message": "Wrote batch 5178 (40,965 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:44.220Z",
+   "level": "info",
+   "message": "Wrote batch 5179 (40,973 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:44.400Z",
+   "level": "info",
+   "message": "Wrote batch 5180 (40,981 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:44.580Z",
+   "level": "info",
+   "message": "Wrote batch 5181 (40,989 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:44.760Z",
+   "level": "info",
+   "message": "Wrote batch 5182 (40,997 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:44.940Z",
+   "level": "info",
+   "message": "Wrote batch 5183 (41,005 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:45.120Z",
+   "level": "info",
+   "message": "Wrote batch 5184 (41,013 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:45.300Z",
+   "level": "info",
+   "message": "Wrote batch 5185 (41,021 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:45.480Z",
+   "level": "info",
+   "message": "Wrote batch 5186 (41,028 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:45.660Z",
+   "level": "info",
+   "message": "Wrote batch 5187 (41,036 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:45.840Z",
+   "level": "info",
+   "message": "Wrote batch 5188 (41,044 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:46.020Z",
+   "level": "info",
+   "message": "Wrote batch 5189 (41,052 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:46.200Z",
+   "level": "info",
+   "message": "Wrote batch 5190 (41,060 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:46.380Z",
+   "level": "info",
+   "message": "Wrote batch 5191 (41,068 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:46.560Z",
+   "level": "info",
+   "message": "Wrote batch 5192 (41,076 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:46.740Z",
+   "level": "info",
+   "message": "Wrote batch 5193 (41,084 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:46.920Z",
+   "level": "info",
+   "message": "Wrote batch 5194 (41,092 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:47.100Z",
+   "level": "info",
+   "message": "Wrote batch 5195 (41,100 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:47.280Z",
+   "level": "info",
+   "message": "Wrote batch 5196 (41,108 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:47.460Z",
+   "level": "info",
+   "message": "Wrote batch 5197 (41,116 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:47.640Z",
+   "level": "info",
+   "message": "Wrote batch 5198 (41,123 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:47.820Z",
+   "level": "info",
+   "message": "Wrote batch 5199 (41,131 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:48.000Z",
+   "level": "info",
+   "message": "Wrote batch 5200 (41,139 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:48.180Z",
+   "level": "info",
+   "message": "Wrote batch 5201 (41,147 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:48.360Z",
+   "level": "info",
+   "message": "Wrote batch 5202 (41,155 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:48.540Z",
+   "level": "info",
+   "message": "Wrote batch 5203 (41,163 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:48.720Z",
+   "level": "info",
+   "message": "Wrote batch 5204 (41,171 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:48.900Z",
+   "level": "info",
+   "message": "Wrote batch 5205 (41,179 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:49.080Z",
+   "level": "info",
+   "message": "Wrote batch 5206 (41,187 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:49.260Z",
+   "level": "info",
+   "message": "Wrote batch 5207 (41,195 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:49.440Z",
+   "level": "info",
+   "message": "Wrote batch 5208 (41,203 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:49.620Z",
+   "level": "info",
+   "message": "Wrote batch 5209 (41,210 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:49.800Z",
+   "level": "info",
+   "message": "Wrote batch 5210 (41,218 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:49.980Z",
+   "level": "info",
+   "message": "Wrote batch 5211 (41,226 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:50.160Z",
+   "level": "info",
+   "message": "Wrote batch 5212 (41,234 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:50.340Z",
+   "level": "info",
+   "message": "Wrote batch 5213 (41,242 rows so far)"
+  },
+  {
+   "ts": "2026-12-07T07:13:50.520Z",
+   "level": "info",
+   "message": "Wrote batch 5214 (41,250 rows so far)"
+  }
+ ],
+ "truncated": true,
+ "total_lines": 5214
+}

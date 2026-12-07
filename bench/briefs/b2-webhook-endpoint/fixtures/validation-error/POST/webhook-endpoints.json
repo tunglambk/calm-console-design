@@ -1,0 +1,21 @@
+{
+  "__status": 422,
+  "body": {
+    "error": {
+      "code": "validation_failed",
+      "message": "Validation failed",
+      "fields": [
+        {
+          "path": "url",
+          "code": "must_be_https",
+          "message": "URL must use https"
+        },
+        {
+          "path": "events",
+          "code": "required",
+          "message": "Select at least one event"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "we_3KgA71",
+  "url": "https://hooks.example.com/new",
+  "description": "Data warehouse",
+  "events": [
+    "invoice.paid"
+  ],
+  "enabled": true,
+  "created_at": "2026-12-07T07:05:00Z",
+  "last_delivery": null,
+  "signing_secret": "example_signing_secret_do_not_use_0001"
+}

@@ -1,0 +1,36 @@
+{
+  "data": [
+    {
+      "id": "we_3KfP0q",
+      "url": "https://hooks.example.com/billing",
+      "description": "Accounting sync",
+      "events": [
+        "invoice.paid",
+        "invoice.payment_failed"
+      ],
+      "enabled": true,
+      "created_at": "2026-11-02T09:14:00Z",
+      "last_delivery": {
+        "at": "2026-12-07T06:40:11Z",
+        "status": "succeeded",
+        "http_status": 200
+      }
+    },
+    {
+      "id": "we_3KfP9z",
+      "url": "https://crm.example.org/api/v2/webhooks/incoming/customers?source=billing",
+      "description": null,
+      "events": [
+        "customer.created",
+        "customer.deleted"
+      ],
+      "enabled": false,
+      "created_at": "2026-10-18T15:30:00Z",
+      "last_delivery": {
+        "at": "2026-11-30T23:02:45Z",
+        "status": "failed",
+        "http_status": 503
+      }
+    }
+  ]
+}

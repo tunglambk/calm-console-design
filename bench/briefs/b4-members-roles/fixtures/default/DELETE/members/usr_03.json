@@ -1,0 +1,10 @@
+{
+  "__status": 403,
+  "body": {
+    "error": {
+      "code": "forbidden",
+      "message": "Forbidden",
+      "required_permission": "members.remove"
+    }
+  }
+}

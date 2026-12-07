@@ -1,0 +1,21 @@
+/* Design tokens. Components reference these variables in their CSS modules. */
+:root {
+  --canvas: #fbfaf8;
+  --surface: #ffffff;
+  --surface-sunken: #f3f1ed;
+  --border: rgba(28, 25, 23, 0.12);
+  --text: #1c1917;
+  --text-secondary: #57534e;
+  --text-tertiary: #5f5a55;
+  --accent: #0f766e;
+  --accent-contrast: #ffffff;
+  --success: #15803d;
+  --warning: #a16207;
+  --danger: #b91c1c;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --radius: 6px;
+}

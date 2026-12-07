@@ -1,0 +1,42 @@
+openapi: 3.1.0
+info:
+  title: Usage API
+  version: 1.0.0
+paths:
+  /usage:
+    get:
+      summary: Usage of metered resources in the current billing period
+      responses:
+        '200':
+          description: Current period usage
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [period_start, period_end, resets_at, items, overage_policy]
+                properties:
+                  period_start: { type: string, format: date-time }
+                  period_end: { type: string, format: date-time }
+                  resets_at: { type: string, format: date-time, description: When counters reset to zero (UTC) }
+                  overage_policy:
+                    type: string
+                    enum: [block, bill]
+                    description: What happens when a limit is reached. block stops new usage; bill charges overage.
+                  items:
+                    type: array
+                    items:
+                      type: object
+                      required: [metric, used, limit, unit]
+                      properties:
+                        metric: { type: string, enum: [api_requests, storage, seats, exports] }
+                        used: { type: number }
+                        limit: { type: [number, 'null'], description: null means unlimited }
+                        unit: { type: string, enum: [requests, bytes, seats, exports], description: bytes are reported in bytes (1 GiB = 1073741824) }
+        '500':
+          description: Unexpected error
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  error: { type: object, properties: { code: { type: string }, message: { type: string }, request_id: { type: string } } }

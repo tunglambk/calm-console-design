@@ -1,0 +1,26 @@
+{
+ "lines": [
+  {
+   "ts": "2026-12-07T05:12:47.010Z",
+   "level": "info",
+   "message": "Connecting to CRM source"
+  },
+  {
+   "ts": "2026-12-07T05:12:48.402Z",
+   "level": "info",
+   "message": "Importing customers in batches of 500"
+  },
+  {
+   "ts": "2026-12-07T05:19:02.877Z",
+   "level": "warn",
+   "message": "Workspace row quota at 100% (50,000 of 50,000)"
+  },
+  {
+   "ts": "2026-12-07T05:19:03.120Z",
+   "level": "error",
+   "message": "Import stopped: quota_exceeded"
+  }
+ ],
+ "truncated": false,
+ "total_lines": 4
+}

@@ -1,0 +1,32 @@
+{
+  "period_start": "2026-12-01T00:00:00Z",
+  "period_end": "2026-12-31T23:59:59Z",
+  "resets_at": "2027-01-01T00:00:00Z",
+  "overage_policy": "bill",
+  "items": [
+    {
+      "metric": "api_requests",
+      "used": 987654,
+      "limit": 1000000,
+      "unit": "requests"
+    },
+    {
+      "metric": "storage",
+      "used": 8804682956,
+      "limit": 10737418240,
+      "unit": "bytes"
+    },
+    {
+      "metric": "seats",
+      "used": 12,
+      "limit": null,
+      "unit": "seats"
+    },
+    {
+      "metric": "exports",
+      "used": 104,
+      "limit": 100,
+      "unit": "exports"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ops Console</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="sidebar">
+      <div style="font-weight: 600; margin: 0 8px 12px">Ops Console</div>
+      <a href="#">Overview</a>
+      <a href="#" aria-current="page">Jobs</a>
+      <a href="#">Deployments</a>
+    </nav>
+    <main>
+      <div class="page-header">
+        <h1>Jobs</h1>
+        <button class="btn">Export</button>
+        <button class="btn">Import</button>
+        <button class="btn">Refresh</button>
+        <button class="btn">Settings</button>
+      </div>
+
+      <div class="toolbar">
+        <input id="search" type="text" placeholder="Search jobs" />
+        <select id="status-filter">
+          <option value="">All statuses</option>
+          <option value="queued">Queued</option>
+          <option value="running">Running</option>
+          <option value="succeeded">Succeeded</option>
+          <option value="failed">Failed</option>
+          <option value="canceled">Canceled</option>
+        </select>
+      </div>
+
+      <div class="panel">
+        <div class="inner">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Status</th>
+                <th>Created</th>
+                <th>Cost center</th>
+                <th>ETA</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+          <div id="empty" class="empty" hidden>No jobs yet. Create your first export.</div>
+        </div>
+      </div>
+
+      <div class="panel" id="detail">
+        <div class="detail-header">
+          <h2 id="detail-name"></h2>
+          <span class="detail-meta" id="detail-meta"></span>
+          <button class="icon-btn" id="copy-id"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button>
+        </div>
+        <div style="margin: 8px 0">
+          <button class="btn" id="cancel-job">Cancel job</button>
+          <button class="btn" id="delete-job">Delete job</button>
+        </div>
+        <div class="logs" id="logs"></div>
+        <form id="rerun" style="margin-top: 8px">
+          <label>Rerun with batch size <input name="batch" type="number" value="500" /></label>
+          <button class="btn" type="submit">Submit</button>
+        </form>
+      </div>
+    </main>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

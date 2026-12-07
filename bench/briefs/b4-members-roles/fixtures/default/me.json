@@ -1,0 +1,8 @@
+{
+  "id": "usr_04",
+  "email": "lan@example.com",
+  "role": "viewer",
+  "permissions": [
+    "members.read"
+  ]
+}

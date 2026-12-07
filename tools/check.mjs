@@ -45,7 +45,7 @@ const DERIVED_FILES = [
 const MEDIA_EXT = new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.mp4', '.mov', '.webm']);
 const ALLOWED_EXT = new Set([
   '', '.md', '.json', '.yml', '.yaml', '.mjs', '.cjs', '.js', '.jsx', '.ts', '.tsx',
-  '.vue', '.svelte', '.html', '.css', '.txt', '.toml',
+  '.vue', '.svelte', '.html', '.css', '.txt', '.toml', '.sh', '.sql',
 ]);
 
 const EM_DASH = String.fromCharCode(0x2014);

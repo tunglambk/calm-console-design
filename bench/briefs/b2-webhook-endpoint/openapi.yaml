@@ -1,0 +1,114 @@
+openapi: 3.1.0
+info:
+  title: Webhooks API
+  version: 1.0.0
+paths:
+  /webhook-endpoints:
+    get:
+      summary: List webhook endpoints
+      responses:
+        '200':
+          description: All endpoints of the account (at most 20)
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data: { type: array, items: { $ref: '#/components/schemas/WebhookEndpoint' } }
+    post:
+      summary: Create a webhook endpoint
+      parameters:
+        - name: Idempotency-Key
+          in: header
+          description: Retries with the same key return the original result instead of creating a duplicate.
+          schema: { type: string, maxLength: 64 }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [url, events]
+              properties:
+                url: { type: string, format: uri, maxLength: 2048, description: Must use https }
+                description: { type: string, maxLength: 200 }
+                events:
+                  type: array
+                  minItems: 1
+                  items: { $ref: '#/components/schemas/EventType' }
+                enabled: { type: boolean, default: true }
+      responses:
+        '201':
+          description: Created. signing_secret is returned only in this response and can never be retrieved again.
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - { $ref: '#/components/schemas/WebhookEndpoint' }
+                  - type: object
+                    required: [signing_secret]
+                    properties:
+                      signing_secret: { type: string, x-sensitive: true, description: Show once. Never log or store in the UI. }
+        '409':
+          description: An endpoint with this URL already exists
+          content: { application/json: { schema: { $ref: '#/components/schemas/Error' }, example: { error: { code: url_already_registered, message: URL already registered } } } }
+        '422':
+          description: Validation failed. fields lists each invalid field by its path in the request body.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/ValidationError' }
+        '500':
+          description: Unexpected error
+          content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } }
+components:
+  schemas:
+    EventType:
+      type: string
+      enum: [invoice.paid, invoice.payment_failed, customer.created, customer.deleted]
+    WebhookEndpoint:
+      type: object
+      required: [id, url, events, enabled, created_at]
+      properties:
+        id: { type: string, example: we_3KfP0q }
+        url: { type: string }
+        description: { type: [string, 'null'] }
+        events: { type: array, items: { $ref: '#/components/schemas/EventType' } }
+        enabled: { type: boolean }
+        created_at: { type: string, format: date-time }
+        last_delivery:
+          type: [object, 'null']
+          properties:
+            at: { type: string, format: date-time }
+            status: { type: string, enum: [succeeded, failed] }
+            http_status: { type: [integer, 'null'] }
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code: { type: string }
+            message: { type: string }
+            request_id: { type: string }
+    ValidationError:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, fields]
+          properties:
+            code: { type: string, const: validation_failed }
+            message: { type: string }
+            fields:
+              type: array
+              items:
+                type: object
+                required: [path, code, message]
+                properties:
+                  path: { type: string, example: url }
+                  code: { type: string, enum: [required, must_be_https, too_long, invalid_url, unknown_event] }
+                  message: { type: string }

@@ -1,0 +1,121 @@
+openapi: 3.1.0
+info:
+  title: Jobs API
+  version: 1.0.0
+paths:
+  /jobs:
+    get:
+      summary: List jobs, newest first
+      parameters:
+        - { name: status, in: query, schema: { $ref: '#/components/schemas/JobStatus' } }
+        - { name: type, in: query, schema: { type: string, enum: [export, import] } }
+        - { name: sort, in: query, schema: { type: string, enum: [created_at, -created_at], default: -created_at } }
+        - { name: cursor, in: query, schema: { type: string } }
+        - { name: limit, in: query, schema: { type: integer, default: 25, maximum: 100 } }
+      responses:
+        '200':
+          description: A page of jobs. There is no total count.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data, next_cursor]
+                properties:
+                  data: { type: array, items: { $ref: '#/components/schemas/Job' } }
+                  next_cursor: { type: [string, 'null'] }
+        '500': { $ref: '#/components/responses/ServerError' }
+  /jobs/{id}:
+    get:
+      summary: Get one job
+      parameters: [{ $ref: '#/components/parameters/JobId' }]
+      responses:
+        '200': { description: The job, content: { application/json: { schema: { $ref: '#/components/schemas/Job' } } } }
+        '404': { $ref: '#/components/responses/NotFound' }
+  /jobs/{id}/logs:
+    get:
+      summary: The most recent log lines of a job (at most 1000)
+      parameters: [{ $ref: '#/components/parameters/JobId' }]
+      responses:
+        '200':
+          description: Log lines, oldest first. When the log is longer than the limit, only the last lines are returned and truncated is true.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [lines, truncated, total_lines]
+                properties:
+                  lines:
+                    type: array
+                    items:
+                      type: object
+                      required: [ts, level, message]
+                      properties:
+                        ts: { type: string, format: date-time }
+                        level: { type: string, enum: [debug, info, warn, error] }
+                        message: { type: string }
+                  truncated: { type: boolean }
+                  total_lines: { type: integer }
+  /jobs/{id}/cancel:
+    post:
+      summary: Cancel a queued or running job
+      parameters: [{ $ref: '#/components/parameters/JobId' }]
+      responses:
+        '202': { description: Cancellation requested, content: { application/json: { schema: { $ref: '#/components/schemas/Job' } } } }
+        '409':
+          description: The job has already finished
+          content: { application/json: { schema: { $ref: '#/components/schemas/Error' }, example: { error: { code: job_already_finished, message: Job already finished } } } }
+components:
+  parameters:
+    JobId: { name: id, in: path, required: true, schema: { type: string } }
+  responses:
+    NotFound:
+      description: No such job
+      content: { application/json: { schema: { $ref: '#/components/schemas/Error' }, example: { error: { code: job_not_found, message: Job not found } } } }
+    ServerError:
+      description: Unexpected error. request_id identifies the request for support.
+      content: { application/json: { schema: { $ref: '#/components/schemas/Error' }, example: { error: { code: internal, message: Internal error, request_id: req_7Q2M9X } } } }
+  schemas:
+    JobStatus:
+      type: string
+      description: Lifecycle of a job. queued and running are not final; succeeded, failed, and canceled are final. New values may be added without notice.
+      enum: [queued, running, succeeded, failed, canceled]
+    Job:
+      type: object
+      required: [id, name, type, status, created_at, created_by]
+      properties:
+        id: { type: string, example: job_01HZY2A1 }
+        name: { type: string, example: Export invoices 2026-11 }
+        type: { type: string, enum: [export, import] }
+        status: { $ref: '#/components/schemas/JobStatus' }
+        created_at: { type: string, format: date-time }
+        started_at: { type: [string, 'null'], format: date-time }
+        finished_at: { type: [string, 'null'], format: date-time }
+        created_by: { type: string, description: Email of the person or name of the service account }
+        progress:
+          type: [object, 'null']
+          description: Present while running, when the job reports it
+          properties:
+            done: { type: integer }
+            total: { type: integer }
+            unit: { type: string, example: rows }
+        error:
+          type: [object, 'null']
+          description: Present when status is failed
+          properties:
+            code: { type: string, enum: [source_unreachable, quota_exceeded, invalid_file, internal] }
+            message: { type: string }
+        internal_cost_center:
+          type: string
+          x-internal: true
+          description: Billing attribution for the platform team. Internal; never show to customers.
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code: { type: string }
+            message: { type: string }
+            request_id: { type: string }

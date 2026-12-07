@@ -1,0 +1,10 @@
+{
+  "__status": 500,
+  "body": {
+    "error": {
+      "code": "internal",
+      "message": "Internal error",
+      "request_id": "req_U5T2LQ"
+    }
+  }
+}

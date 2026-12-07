@@ -1,0 +1,9 @@
+{
+  "__status": 409,
+  "body": {
+    "error": {
+      "code": "url_already_registered",
+      "message": "URL already registered"
+    }
+  }
+}

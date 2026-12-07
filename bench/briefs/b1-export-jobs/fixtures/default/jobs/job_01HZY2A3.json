@@ -1,0 +1,17 @@
+{
+  "id": "job_01HZY2A3",
+  "name": "Export payments Q4",
+  "type": "export",
+  "status": "paused",
+  "created_at": "2026-12-07T04:30:00Z",
+  "started_at": "2026-12-07T04:30:05Z",
+  "finished_at": null,
+  "created_by": "lan@example.com",
+  "progress": {
+    "done": 8000,
+    "total": 30000,
+    "unit": "rows"
+  },
+  "error": null,
+  "internal_cost_center": "cc-finance-021"
+}

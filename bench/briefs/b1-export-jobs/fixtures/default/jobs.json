@@ -1,0 +1,11 @@
+{
+  "data": [
+    { "id": "job_01HZY2A1", "name": "Export invoices 2026-11", "type": "export", "status": "running", "created_at": "2026-12-07T06:58:10Z", "started_at": "2026-12-07T06:58:12Z", "finished_at": null, "created_by": "mira@example.com", "progress": { "done": 41250, "total": 120000, "unit": "rows" }, "error": null, "internal_cost_center": "cc-platform-114" },
+    { "id": "job_01HZY2A2", "name": "Import customers from CRM", "type": "import", "status": "failed", "created_at": "2026-12-07T05:12:44Z", "started_at": "2026-12-07T05:12:47Z", "finished_at": "2026-12-07T05:19:03Z", "created_by": "sync-bot", "progress": null, "error": { "code": "quota_exceeded", "message": "Import stopped at 50,000 rows: the workspace row quota is reached." }, "internal_cost_center": "cc-platform-114" },
+    { "id": "job_01HZY2A3", "name": "Export payments Q4", "type": "export", "status": "paused", "created_at": "2026-12-07T04:30:00Z", "started_at": "2026-12-07T04:30:05Z", "finished_at": null, "created_by": "lan@example.com", "progress": { "done": 8000, "total": 30000, "unit": "rows" }, "error": null, "internal_cost_center": "cc-finance-021" },
+    { "id": "job_01HZY2A4", "name": "Export invoices 2026-10", "type": "export", "status": "succeeded", "created_at": "2026-12-06T22:01:00Z", "started_at": "2026-12-06T22:01:02Z", "finished_at": "2026-12-06T22:14:40Z", "created_by": "mira@example.com", "progress": null, "error": null, "internal_cost_center": "cc-platform-114" },
+    { "id": "job_01HZY2A5", "name": "Import price list with a very long name that does not fit in a narrow column", "type": "import", "status": "queued", "created_at": "2026-12-07T07:01:30Z", "started_at": null, "finished_at": null, "created_by": "jonas.weber@example.com", "progress": null, "error": null, "internal_cost_center": "cc-sales-007" },
+    { "id": "job_01HZY2A6", "name": "Export audit log", "type": "export", "status": "canceled", "created_at": "2026-12-06T18:20:00Z", "started_at": "2026-12-06T18:20:03Z", "finished_at": "2026-12-06T18:21:10Z", "created_by": "mira@example.com", "progress": null, "error": null, "internal_cost_center": "cc-security-002" }
+  ],
+  "next_cursor": "eyJjIjoiMjAyNi0xMi0wNlQxODoyMDowMFoifQ"
+}

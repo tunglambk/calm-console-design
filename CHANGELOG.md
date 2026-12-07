@@ -11,6 +11,7 @@ All notable changes to this project are documented here. The format follows [Kee
 - References adapted from interface-design and frontend-design: `foundations.md` (hierarchy, type, color and tokens, density, depth, controls, polish, motion, CSS conflicts), `writing.md` (interface copy), `review.md` (five-step review with lenses, severity, and an approval bar), `deslop.md` (two-pass cleanup), `design-file.md` (reading and saving decisions in `DESIGN.md`).
 - `assets/DESIGN.template.md`, which passes the open DESIGN.md format's linter.
 - New references: `console-patterns.md` (tables, detail pages, status and lifecycle, forms, destructive actions, logs, permissions, localization, settings, overviews and quotas, navigation, feedback, loading), `api-contract.md` (display only what the API returns, error mapping, mocks from the contract, boundary rules), `accessibility.md` (a measurable minimum aligned with WCAG 2.2 AA), `visual-check.md` (desktop and phone screenshots with the tools at hand, or an explicit "not visually verified").
+- Evaluation harness (not part of the installed skill): 26 trigger cases for `claude plugin eval` in `evals/` (13 that must activate the skill, 13 that must not, across a React, a Vue, and a backend-only workspace); a Codex runner for the same cases; two starter apps; four quality briefs with API contracts and fixtures; a review fixture with 20 seeded defects, 5 decoys, and an answer key; a scoring rubric.
 
 ### Changed from the sources
 

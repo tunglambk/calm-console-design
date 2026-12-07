@@ -1,0 +1,1 @@
+Review this jobs screen (index.html with styles.css and app.js) before we ship it. The API contract is in api/openapi.yaml and the design decisions are in DESIGN.md. Report the problems you find; do not change the code.

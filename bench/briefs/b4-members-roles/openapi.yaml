@@ -1,0 +1,121 @@
+openapi: 3.1.0
+info:
+  title: Members API
+  version: 1.0.0
+paths:
+  /me:
+    get:
+      summary: The signed-in user and what they may do
+      responses:
+        '200':
+          description: Current user
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [id, email, role, permissions]
+                properties:
+                  id: { type: string }
+                  email: { type: string }
+                  role: { $ref: '#/components/schemas/Role' }
+                  permissions:
+                    type: array
+                    description: Actions the current user may perform. The server enforces them regardless of the UI.
+                    items: { type: string, enum: [members.read, members.invite, members.remove, members.change_role] }
+  /members:
+    get:
+      summary: List members
+      parameters:
+        - { name: q, in: query, description: Search by name or email, schema: { type: string } }
+        - { name: role, in: query, schema: { $ref: '#/components/schemas/Role' } }
+        - { name: cursor, in: query, schema: { type: string } }
+      responses:
+        '200':
+          description: A page of members. There is no total count.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data, next_cursor]
+                properties:
+                  data: { type: array, items: { $ref: '#/components/schemas/Member' } }
+                  next_cursor: { type: [string, 'null'] }
+  /members/{id}:
+    delete:
+      summary: Remove a member from the workspace. Their sessions end immediately.
+      parameters: [{ name: id, in: path, required: true, schema: { type: string } }]
+      responses:
+        '204': { description: Removed }
+        '403':
+          description: Missing members.remove
+          content: { application/json: { schema: { $ref: '#/components/schemas/Error' }, example: { error: { code: forbidden, message: Forbidden, required_permission: members.remove } } } }
+        '409':
+          description: The last owner cannot be removed
+          content: { application/json: { schema: { $ref: '#/components/schemas/Error' }, example: { error: { code: last_owner, message: Cannot remove the last owner } } } }
+  /invitations:
+    get:
+      summary: Pending invitations
+      responses:
+        '200':
+          description: Invitations that have not been accepted yet
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [data]
+                properties:
+                  data:
+                    type: array
+                    items:
+                      type: object
+                      required: [id, email, role, invited_at, expires_at]
+                      properties:
+                        id: { type: string }
+                        email: { type: string }
+                        role: { $ref: '#/components/schemas/Role' }
+                        invited_at: { type: string, format: date-time }
+                        expires_at: { type: string, format: date-time }
+    post:
+      summary: Invite someone by email
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, role]
+              properties:
+                email: { type: string, format: email }
+                role: { $ref: '#/components/schemas/Role' }
+      responses:
+        '201': { description: Invitation sent }
+        '403': { description: Missing members.invite, content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+        '409': { description: Already a member or already invited, content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+        '422': { description: Invalid email or role, content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+components:
+  schemas:
+    Role:
+      type: string
+      enum: [owner, admin, member, viewer]
+    Member:
+      type: object
+      required: [id, name, email, role, joined_at]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        email: { type: string }
+        role: { $ref: '#/components/schemas/Role' }
+        joined_at: { type: string, format: date-time }
+        last_active_at: { type: [string, 'null'], format: date-time }
+        mfa_enabled: { type: boolean }
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message]
+          properties:
+            code: { type: string }
+            message: { type: string }
+            required_permission: { type: string }
