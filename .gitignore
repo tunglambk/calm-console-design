@@ -1,0 +1,42 @@
+# deploy and tooling state
+.vercel/
+.netlify/
+.firebase/
+.wrangler/
+.amplify/
+.terraform/
+
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# dependencies and builds (bench starters)
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.svelte-kit/
+coverage/
+
+# eval and bench outputs
+evals/results/
+bench/runs/
+*.log
+
+# screenshots made during local checks
+screenshots/
+*.local.png
+
+# agent and editor local state
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# private maintainer files
+.private-denylist

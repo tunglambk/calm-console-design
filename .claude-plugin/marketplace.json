@@ -1,0 +1,19 @@
+{
+  "name": "calm-console-design",
+  "owner": {
+    "name": "tunglambk",
+    "url": "https://github.com/tunglambk"
+  },
+  "metadata": {
+    "description": "Agent skill for designing web consoles, admin panels, and internal tools."
+  },
+  "plugins": [
+    {
+      "name": "calm-console-design",
+      "source": "./",
+      "description": "Designs, builds, and reviews web UI for consoles, admin panels, and internal tools: clear, consistent, and honest about state. Not for landing pages or terminal UIs.",
+      "category": "design",
+      "tags": ["admin-panel", "dashboard", "internal-tools", "web-console", "design-system", "accessibility"]
+    }
+  ]
+}

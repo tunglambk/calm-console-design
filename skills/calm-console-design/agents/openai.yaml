@@ -1,0 +1,6 @@
+interface:
+  display_name: "Calm Console Design"
+  short_description: "Clear, consistent, trustworthy console and admin UI"
+  default_prompt: "Use $calm-console-design to design or review this console screen."
+policy:
+  allow_implicit_invocation: true

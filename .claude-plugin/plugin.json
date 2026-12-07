@@ -1,0 +1,23 @@
+{
+  "name": "calm-console-design",
+  "displayName": "Calm Console Design",
+  "version": "0.1.0",
+  "description": "Designs, builds, and reviews web UI for consoles, admin panels, and internal tools: clear, consistent, and honest about state. Not for landing pages or terminal UIs.",
+  "author": {
+    "name": "tunglambk",
+    "url": "https://github.com/tunglambk"
+  },
+  "homepage": "https://github.com/tunglambk/calm-console-design",
+  "repository": "https://github.com/tunglambk/calm-console-design",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "admin-panel",
+    "dashboard",
+    "internal-tools",
+    "web-console",
+    "design-system",
+    "ui-design",
+    "accessibility"
+  ]
+}
