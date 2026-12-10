@@ -372,11 +372,11 @@ function checkFiles(files) {
     if (/^\.env(\..*)?$/.test(base) && base !== '.env.example') error('environment files must not be committed', rel);
 
     const ext = extname(rel).toLowerCase();
-    if (MEDIA_EXT.has(ext)) {
+    if (MEDIA_EXT.has(ext) && rel !== '.claude-plugin/icon.png') {
       error('media files belong on the gh-pages branch or in release assets, not on main', rel);
       continue;
     }
-    if (!ALLOWED_EXT.has(ext)) error(`file type ${ext} is not allowed on main`, rel);
+    if (!ALLOWED_EXT.has(ext) && rel !== '.claude-plugin/icon.png') error(`file type ${ext} is not allowed on main`, rel);
     if (statSync(join(ROOT, rel)).size > LIMITS.fileBytes) error(`larger than ${LIMITS.fileBytes / 1024} KiB`, rel);
   }
 }

@@ -15,6 +15,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - README with install for each agent, modes, limits, token cost, and how the skill is tested; issue templates (bad output, wrong trigger, pattern request, shared example), a pull request template, and a security policy.
 
+- Plugin icon (`.claude-plugin/icon.png`) and HTML sources for the icon and the repository's social preview in `media/`.
+
 ### Changed from the sources
 
 - Target size follows WCAG 2.2 AA (24 by 24 CSS px); the 44px figure is the AAA criterion.

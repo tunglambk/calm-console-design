@@ -1,0 +1,140 @@
+<!doctype html>
+<!-- Social preview for the GitHub repository. Render at 1280x640; see media/README.md. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      :root {
+        --canvas: #f6f7f9;
+        --surface: #ffffff;
+        --border: rgba(15, 23, 42, 0.1);
+        --text: #0f172a;
+        --text-secondary: #475569;
+        --text-tertiary: #5b6474;
+        --accent: #2f5bd3;
+        --success: #1f7a4d;
+        --danger: #b42318;
+        --info: #2f5bd3;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        width: 1280px;
+        height: 640px;
+        background: var(--canvas);
+        color: var(--text);
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+        display: grid;
+        grid-template-columns: 470px 1fr;
+        gap: 48px;
+        padding: 64px 64px 64px 72px;
+        align-items: center;
+      }
+      h1 {
+        font-size: 56px;
+        line-height: 1.05;
+        font-weight: 650;
+        letter-spacing: -0.02em;
+        margin: 0 0 24px;
+      }
+      p {
+        font-size: 24px;
+        line-height: 1.4;
+        color: var(--text-secondary);
+        margin: 0 0 40px;
+      }
+      code {
+        display: inline-block;
+        font: 16px/1 ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 14px 16px;
+        color: var(--text);
+      }
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .bar {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 16px 20px;
+        border-bottom: 1px solid var(--border);
+      }
+      .bar strong { font-size: 20px; font-weight: 600; }
+      .chip {
+        font-size: 14px;
+        color: var(--text-secondary);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 4px 10px;
+      }
+      .url {
+        margin-left: auto;
+        font: 14px ui-monospace, Menlo, Consolas, monospace;
+        color: var(--text-tertiary);
+      }
+      table { width: 100%; border-collapse: collapse; font-size: 16px; }
+      td { padding: 0 20px; height: 60px; white-space: nowrap; border-bottom: 1px solid var(--border); }
+      tr:last-child td { border-bottom: 0; }
+      .name { font-weight: 500; }
+      .id { font: 13px ui-monospace, Menlo, Consolas, monospace; color: var(--text-tertiary); display: block; margin-top: 2px; }
+      .num { text-align: right; font-variant-numeric: tabular-nums; color: var(--text-secondary); }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 14px;
+        font-weight: 500;
+        padding: 3px 9px;
+        border-radius: 6px;
+        border: 1px solid currentColor;
+      }
+      .badge svg { width: 12px; height: 12px; }
+      .running { color: var(--info); }
+      .failed { color: var(--danger); }
+      .succeeded { color: var(--success); }
+      .neutral { color: var(--text-secondary); }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h1>Calm Console Design</h1>
+      <p>An agent skill for web consoles and admin panels that are clear, consistent, and honest about state.</p>
+      <code>npx skills add tunglambk/calm-console-design</code>
+    </div>
+    <div class="panel" aria-hidden="true">
+      <div class="bar">
+        <strong>Jobs</strong>
+        <span class="chip">Status: any</span>
+        <span class="url">/jobs?sort=-created_at</span>
+      </div>
+      <table>
+        <tr>
+          <td><span class="name">Export invoices</span><span class="id">job_01HZY2A1</span></td>
+          <td><span class="badge running"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="14 8"/></svg>Running</span></td>
+          <td class="num">41,250 rows</td>
+        </tr>
+        <tr>
+          <td><span class="name">Import customers</span><span class="id">job_01HZY2A2</span></td>
+          <td><span class="badge failed"><svg viewBox="0 0 12 12"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="2"/></svg>Failed</span></td>
+          <td class="num">Quota reached</td>
+        </tr>
+        <tr>
+          <td><span class="name">Export payments</span><span class="id">job_01HZY2A3</span></td>
+          <td><span class="badge neutral"><svg viewBox="0 0 12 12"><path d="M4 3v6M8 3v6" stroke="currentColor" stroke-width="2"/></svg>Paused</span></td>
+          <td class="num">8,000 rows</td>
+        </tr>
+        <tr>
+          <td><span class="name">Export audit log</span><span class="id">job_01HZY2A4</span></td>
+          <td><span class="badge succeeded"><svg viewBox="0 0 12 12"><path d="M2.5 6.5l2.5 2.5 4.5-5.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>Succeeded</span></td>
+          <td class="num">13 min</td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>

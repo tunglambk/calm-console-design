@@ -40,3 +40,6 @@ Thumbs.db
 
 # private maintainer files
 .private-denylist
+
+# rendered media (sources live in media/)
+media/out/
