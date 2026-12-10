@@ -128,6 +128,8 @@ Order findings by: data truth and other blockers; hierarchy and focal point; typ
 
 For each finding give the severity, the lens, the location (`file:line` or a screen region), what defaulted or broke, why it costs the user, and the specific fix: the decision, not a patch.
 
+Give each defect its own row and judge its severity on its own. Do not fold a should-fix item into a blocker's row, because the reader then treats both as blockers.
+
 ```
 | Severity | Lens | Where | Finding | Why it matters | Fix |
 |---|---|---|---|---|---|
