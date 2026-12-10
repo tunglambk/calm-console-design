@@ -47,8 +47,9 @@ Model: Sonnet 5.5 (`claude-sonnet-5-5`). Fixture: [`review/`](review/) is a jobs
 | Without the skill | 18 of 20 | 0 of 5 | 14 of 18 | 0 | 0.09 USD |
 | With the skill, first run | 20 of 20 | 0 of 5 | 12 of 20 | 0 | 0.13 USD |
 | With the skill, after the fix below | 19 of 20 | 0 of 5 | 16 of 19 | 0 | 0.17 USD |
+| With the skill, 1.0.1 | 20 of 20 | 0 of 5 | 16 of 20 | 0 | 0.17 USD |
 
-Without the skill, Sonnet 5.5 is already a strong reviewer. It missed the filter state that is not kept in the URL and the rerun button labeled "Submit". With the skill, the review found as many defects or more, and ended with an explicit verdict ("Not approved") against a stated bar. The first run with the skill rated too many items as blockers because it put several defects in one row. The fix gives each defect its own row and severity.
+Without the skill, Sonnet 5.5 is already a strong reviewer. It missed the filter state that is not kept in the URL and the rerun button labeled "Submit". With the skill, the review found as many defects or more, and ended with an explicit verdict ("Not approved") against a stated bar. The first run with the skill rated too many items as blockers because it put several defects in one row. The fix gives each defect its own row and severity. Version 1.0.1 added checks for button labels and off-grid spacing, which earlier runs missed; its run caught both, and still rated four should-fix items as blockers (the panel shadow, the empty state, the missing time zone, and the 409 message).
 
 ### Codex
 
