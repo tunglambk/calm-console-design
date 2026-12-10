@@ -15,7 +15,7 @@ In Claude Code you can also install it as a plugin:
 /plugin install calm-console-design@calm-console-design
 ```
 
-> **Status:** 0.x, in testing before 1.0. The guidance is complete; measured results will be published here once the test pass is done.
+> **Status:** 0.x, in testing before 1.0. Results for Claude Code are [below](#results); Codex results will follow.
 
 ## What it does
 
@@ -113,6 +113,18 @@ skills/calm-console-design/
 
 - [`evals/`](evals/README.md): 26 trigger cases for `claude plugin eval`. Thirteen prompts must activate the skill (tables, forms, status, permissions, quotas, reviews, one prompt not in English); thirteen must not (landing pages, backend code, CLI and TUI work, `console.log`, a cloud console task, a game menu). A runner in `bench/` uses the same cases with Codex.
 - [`bench/`](bench/README.md): four quality briefs with API contracts and fixtures that include the cases agents get wrong (an unknown status, an internal field, truncated logs, validation errors, a read-only role), a scoring rubric, and a review fixture with 20 seeded defects and 5 deliberate design decisions that should not be flagged.
+
+## Results
+
+Measured with Claude Code in December 2026, mostly one run per case, so these are small samples. Full numbers, methods, and the runs that went wrong are in [bench/results.md](bench/results.md).
+
+- **Triggering** (Opus 5.5): all 13 should-trigger cases activated the skill (25 of 25 runs); the 13 should-not-trigger cases never did (0 of 39 runs).
+- **Review** (Sonnet 5.5, a screen with 20 seeded defects): 19 to 20 found with the skill, 18 without; neither flagged any of the 5 deliberate design decisions. With the skill, the review ends with an explicit verdict.
+- **Building a jobs list and detail page** (Sonnet 5.5): better or equal on 13 of 14 rubric criteria. With the skill, the cancel confirmation named the job, logs paused when scrolled up, times showed their zone, and the layout held at phone width. Without it, the screen used fewer font sizes.
+
+![The jobs list at 390 pixels, without and with the skill](https://raw.githubusercontent.com/tunglambk/calm-console-design/gh-pages/results/b1-jobs-list-390.png)
+
+The visual check catches what type checks miss, but only when it runs. In testing, the agent shipped a clipped column and a blank page when it could not take screenshots. When your agent asks to run a browser, let it.
 
 ## FAQ
 

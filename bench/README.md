@@ -8,6 +8,7 @@ Maintainer tooling for measuring the skill. Nothing here is part of the installe
 | `briefs/` | Four quality briefs. Each has `prompt.md` (the prompt, plus the starter in front matter), `openapi.yaml` (the contract), and `fixtures/<scenario>/` (mock responses, including errors and edge cases). |
 | `review/` | A jobs screen with 20 seeded defects and 5 decoys (`fixture/`), the prompt for review mode (`prompt.md`), and the answer key (`answer-key.md`). |
 | `rubric.md` | How to score quality runs. |
+| `results.md` | Measured results so far. |
 | `prepare.mjs` | Builds a workspace for a brief. |
 | `codex-triggers.mjs` | Runs the trigger cases from `evals/` against Codex. |
 

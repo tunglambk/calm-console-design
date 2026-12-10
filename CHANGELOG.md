@@ -17,6 +17,9 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - Plugin icon (`.claude-plugin/icon.png`) and HTML sources for the icon and the repository's social preview in `media/`.
 
+- Measured results for Claude Code in `bench/results.md` and a summary in the README: triggering, review mode, and one build brief. Screenshots live on the `gh-pages` branch.
+- From those results: each review finding gets its own row and severity; the agent must try every render option before it reports "not visually verified"; a warning that `Intl.DateTimeFormat` throws when `dateStyle` or `timeStyle` is combined with `timeZoneName`.
+
 ### Changed from the sources
 
 - Target size follows WCAG 2.2 AA (24 by 24 CSS px); the 44px figure is the AAA criterion.
