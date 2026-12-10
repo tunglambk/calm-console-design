@@ -25,7 +25,8 @@ Coding agents build admin screens that look finished but guess at the boring par
 - **Tell the truth about data:** show only what the API returns, map every status and error code, and render unknown values safely.
 - **Build every state:** loading, empty, no results, and error, each saying what happened and what to do next.
 - **Follow console patterns:** tables with view state in the URL, detail pages with copyable IDs and time zones, forms that put server errors on the right fields, confirmations that name the resource, logs that say when they are truncated, permissions that explain themselves.
-- **Decide instead of default:** one focal point, a type scale, a density in pixels, one depth strategy, and a check for the tells of generated UI.
+- **Decide instead of default:** one focal point, a type scale, a density in pixels, and one depth strategy.
+- **Catch AI slop:** before handing off, check its own output for the signs of generated UI (no focal point, a grid of identical KPI cards, one accent color everywhere, borders instead of spacing, status as a bare colored dot, "Something went wrong") and fix them. It also has a cleanup mode for screens that already look generated.
 - **Check before handing off:** look at the result at desktop and phone width, and check a measurable accessibility minimum aligned with WCAG 2.2 AA. If nothing can render the UI, it says so instead of pretending.
 
 It picks a mode from what you ask:
@@ -34,7 +35,7 @@ It picks a mode from what you ask:
 |---|---|
 | "Build the jobs page", "add a create form" | A short plan for new screens, then code that follows the project and the console patterns |
 | "Review this screen before we ship" | A five-step review with severity levels and an approval bar; no code changes unless you ask |
-| "This looks AI-generated, clean it up" | A two-pass cleanup limited to the lines that changed |
+| "This looks like AI slop, clean it up" | A two-pass cleanup that removes the signs of generated UI, limited to the lines that changed and keeping behavior the same |
 
 Decisions can be saved to `DESIGN.md` in your project, in a format compatible with the open [DESIGN.md format](https://github.com/google-labs-code/design.md), so later screens and later sessions stay consistent.
 
@@ -104,7 +105,7 @@ skills/calm-console-design/
 │   ├── accessibility.md        a measurable minimum aligned with WCAG 2.2 AA
 │   ├── visual-check.md         screenshots at two widths with the tools at hand
 │   ├── review.md               five-step review with an approval bar
-│   ├── deslop.md               two-pass cleanup of generated-looking UI
+│   ├── deslop.md               two-pass cleanup of AI slop in generated-looking UI
 │   └── design-file.md          reading and saving DESIGN.md
 └── assets/DESIGN.template.md
 ```
