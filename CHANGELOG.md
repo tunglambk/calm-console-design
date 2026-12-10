@@ -17,7 +17,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - Plugin icon (`.claude-plugin/icon.png`) and HTML sources for the icon and the repository's social preview in `media/`.
 
-- Measured results for Claude Code in `bench/results.md` and a summary in the README: triggering, review mode, and one build brief. Screenshots live on the `gh-pages` branch.
+- Measured results in `bench/results.md` and a summary in the README: triggering, review mode, and one build brief for Claude Code; triggering and review mode for Codex. Screenshots live on the `gh-pages` branch.
+- `bench/codex-triggers.mjs`: `--model`, `--effort`, several `--case` filters, the first error per case, and a stop when the usage limit is reached.
 - From those results: each review finding gets its own row and severity; the agent must try every render option before it reports "not visually verified"; a warning that `Intl.DateTimeFormat` throws when `dateStyle` or `timeStyle` is combined with `timeZoneName`.
 
 ### Changed from the sources

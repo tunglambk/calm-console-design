@@ -7,7 +7,8 @@
 // "triggered" if Codex executed a command that reads the skill's SKILL.md.
 //
 // Usage:
-//   node bench/codex-triggers.mjs [--runs 3] [--case <substring>] [--out results.json]
+//   node bench/codex-triggers.mjs [--runs 3] [--case <substring>[,<substring>...]] [--model <slug>]
+//     [--effort <low|medium|high>] [--out results.json]
 
 import { spawnSync } from 'node:child_process';
 import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -23,7 +24,9 @@ const opt = (name, fallback) => {
   return i === -1 ? fallback : args[i + 1];
 };
 const runs = Number(opt('--runs', '3'));
-const filter = opt('--case', '');
+const filters = opt('--case', '').split(',').map((f) => f.trim()).filter(Boolean);
+const model = opt('--model', '');
+const effort = opt('--effort', '');
 const out = opt('--out', '');
 
 function loadCases() {
@@ -33,7 +36,7 @@ function loadCases() {
     for (const name of readdirSync(dir).sort()) {
       const caseDir = join(dir, name);
       if (!existsSync(join(caseDir, 'prompt.md'))) continue;
-      if (filter && !`${group}-${name}`.includes(filter)) continue;
+      if (filters.length && !filters.some((f) => `${group}-${name}`.includes(f))) continue;
       const text = readFileSync(join(caseDir, 'prompt.md'), 'utf8');
       const prompt = text.replace(/^---\n[\s\S]*?\n---\n/, '').trim();
       const tags = (text.match(/^tags:\s*\[(.*)\]/m)?.[1] ?? '').split(',').map((t) => t.trim());
@@ -51,10 +54,16 @@ function runOnce(c) {
     cpSync(join(ROOT, 'skills', SKILL), join(ws, '.agents', 'skills', SKILL), { recursive: true });
     const res = spawnSync(
       'codex',
-      ['exec', '--json', '--ephemeral', '--ignore-user-config', '-s', 'read-only', '-C', ws, c.prompt],
+      [
+        'exec', '--json', '--ephemeral', '--ignore-user-config', '-s', 'read-only',
+        ...(model ? ['-m', model] : []),
+        ...(effort ? ['-c', `model_reasoning_effort="${effort}"`] : []),
+        '-C', ws, c.prompt,
+      ],
       { encoding: 'utf8', timeout: 420_000, maxBuffer: 64 * 1024 * 1024 },
     );
     if (res.error) return { error: String(res.error) };
+    if (/usage limit|rate limit/i.test(`${res.stdout}\n${res.stderr}`) && res.status !== 0) return { error: 'usage limit', limit: true };
     let triggered = false;
     for (const line of res.stdout.split('\n')) {
       if (!line.trim()) continue;
@@ -66,6 +75,10 @@ function runOnce(c) {
         // ignore non-JSON lines
       }
     }
+    if (res.status !== 0 && !triggered) {
+      const failed = res.stdout.split('\n').filter((l) => l.includes('"turn.failed"') || l.includes('"type":"error"')).pop();
+      return { error: `codex exited ${res.status}: ${(failed ?? res.stderr).slice(-300)}` };
+    }
     return { triggered, exit: res.status };
   } finally {
     rmSync(ws, { recursive: true, force: true });
@@ -74,14 +87,25 @@ function runOnce(c) {
 
 const cases = loadCases();
 const results = [];
+let stopped = false;
 for (const c of cases) {
   const outcomes = [];
-  for (let i = 0; i < runs; i++) outcomes.push(runOnce(c));
+  for (let i = 0; i < runs && !stopped; i++) {
+    const o = runOnce(c);
+    outcomes.push(o);
+    if (o.limit) stopped = true;
+  }
+  if (stopped && outcomes.every((o) => o.error)) {
+    console.log(`STOP  usage limit reached at ${c.id}; later cases were not run.`);
+    break;
+  }
   const fired = outcomes.filter((o) => o.triggered).length;
   const errors = outcomes.filter((o) => o.error).length;
   const pass = c.positive ? fired * 3 >= runs * 2 : fired === 0;
   results.push({ id: c.id, positive: c.positive, tags: c.tags, fired, runs, errors, pass });
   console.log(`${pass ? 'PASS' : 'FAIL'}  ${c.id}  triggered ${fired}/${runs}${errors ? `  (${errors} errors)` : ''}`);
+  const firstError = outcomes.find((o) => o.error)?.error;
+  if (firstError) console.log(`      error: ${firstError.slice(0, 300)}`);
 }
 
 const pos = results.filter((r) => r.positive);

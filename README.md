@@ -15,7 +15,7 @@ In Claude Code you can also install it as a plugin:
 /plugin install calm-console-design@calm-console-design
 ```
 
-> **Status:** 0.x, in testing before 1.0. Results for Claude Code are [below](#results); Codex results will follow.
+> **Status:** 0.x, in testing before 1.0. Measured results for Claude Code and Codex are [below](#results).
 
 ## What it does
 
@@ -117,11 +117,11 @@ skills/calm-console-design/
 
 ## Results
 
-Measured with Claude Code in December 2026, mostly one run per case, so these are small samples. Full numbers, methods, and the runs that went wrong are in [bench/results.md](bench/results.md).
+Measured with Claude Code and Codex in December 2026, mostly one run per case, so these are small samples. Full numbers, methods, and the runs that went wrong are in [bench/results.md](bench/results.md).
 
-- **Triggering** (Opus 5.5): all 13 should-trigger cases activated the skill (25 of 25 runs); the 13 should-not-trigger cases never did (0 of 39 runs).
-- **Review** (Sonnet 5.5, a screen with 20 seeded defects): 19 to 20 found with the skill, 18 without; neither flagged any of the 5 deliberate design decisions. With the skill, the review ends with an explicit verdict.
-- **Building a jobs list and detail page** (Sonnet 5.5): better or equal on 13 of 14 rubric criteria. With the skill, the cancel confirmation named the job, logs paused when scrolled up, times showed their zone, and the layout held at phone width. Without it, the screen used fewer font sizes.
+- **Triggering:** in Claude Code (Opus 5.5), all 13 should-trigger cases activated the skill (25 of 25 runs) and the 13 should-not-trigger cases never did (0 of 39 runs). In Codex (GPT-6.2 Sol), 6 of 6 and 0 of 6.
+- **Review** (a screen with 20 seeded defects): Sonnet 5.5 found 19 to 20 with the skill and 18 without; GPT-6.2 Sol in Codex found 18 with the skill and 15 without, and rated severity closer to the answer key. No run flagged any of the 5 deliberate design decisions. With the skill, the review ends with an explicit verdict.
+- **Building a jobs list and detail page** (Claude Code, Sonnet 5.5): better or equal on 13 of 14 rubric criteria. With the skill, the cancel confirmation named the job, logs paused when scrolled up, times showed their zone, and the layout held at phone width. Without it, the screen used fewer font sizes.
 
 ![The jobs list at 390 pixels, without and with the skill](https://raw.githubusercontent.com/tunglambk/calm-console-design/gh-pages/results/b1-jobs-list-390.png)
 

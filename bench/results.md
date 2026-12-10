@@ -1,6 +1,6 @@
 # Results
 
-Measured in December 2026 with Claude Code 2.1.318. Codex results will be added when they are run.
+Measured in December 2026 with Claude Code 2.1.318 and Codex CLI 0.175.0.
 
 Most cases ran once per arm, so these numbers are small samples. Read them as evidence, not as proof. Everything that was run is reported here, including the runs where the skill did not help.
 
@@ -14,6 +14,8 @@ Most cases ran once per arm, so these numbers are small samples. Read them as ev
 
 ## Triggering
 
+### Claude Code
+
 Model: Opus 5.5 (`claude-opus-5-5`). Cases: [`evals/`](../evals/README.md), run with `claude plugin eval`, read-only tools plus `Skill`.
 
 | Group | Cases | Graded runs | Result |
@@ -23,7 +25,20 @@ Model: Opus 5.5 (`claude-opus-5-5`). Cases: [`evals/`](../evals/README.md), run 
 
 Seven positive cases ran three times and six ran once. One positive run hit the 300-second timeout after it had already invoked the skill; it is counted as triggered. Two earlier runs timed out without a trace and are not counted.
 
+### Codex
+
+Model: GPT-6.2 Sol (`gpt-6.2-sol`, reasoning effort low), with [`codex-triggers.mjs`](codex-triggers.mjs): the skill installed at `.agents/skills/`, read-only sandbox, user configuration ignored. A run counts as triggered when Codex reads the skill's `SKILL.md`. Twelve cases, one run each, with the negatives chosen as the closest calls.
+
+| Group | Cases | Result |
+|---|---|---|
+| Should trigger | 6 (jobs list, webhook form errors, review, "looks generated", a prompt not in English, viewer permissions) | 6 of 6 triggered |
+| Should not trigger | 6 (`console.log`, a cloud console IAM task, a TUI dashboard, a REST endpoint, a database index, a landing page) | 0 of 6 triggered |
+
+Codex CLI 0.159.2 could not see the GPT-6.2 models: the model list a ChatGPT account gets depends on the CLI version. Update Codex if a model on the pricing page is missing.
+
 ## Review mode
+
+### Claude Code
 
 Model: Sonnet 5.5 (`claude-sonnet-5-5`). Fixture: [`review/`](review/) is a jobs screen with 20 seeded defects and 5 deliberate design decisions that `DESIGN.md` records and a good review should not flag. Read-only tools, code only (no rendering), the answer key kept out of the workspace.
 
@@ -34,6 +49,17 @@ Model: Sonnet 5.5 (`claude-sonnet-5-5`). Fixture: [`review/`](review/) is a jobs
 | With the skill, after the fix below | 19 of 20 | 0 of 5 | 16 of 19 | 0 | 0.17 USD |
 
 Without the skill, Sonnet 5.5 is already a strong reviewer. It missed the filter state that is not kept in the URL and the rerun button labeled "Submit". With the skill, the review found as many defects or more, and ended with an explicit verdict ("Not approved") against a stated bar. The first run with the skill rated too many items as blockers because it put several defects in one row. The fix gives each defect its own row and severity.
+
+### Codex
+
+Model: GPT-6.2 Sol, reasoning effort low, read-only sandbox, one run per arm.
+
+| Arm | Defects found | Decoys flagged | Severity matches the key | Wrong findings |
+|---|---|---|---|---|
+| Without the skill | 15 of 20 | 0 of 5 | 9 of 15 | 0 |
+| With the skill | 18 of 20 | 0 of 5 | 14 of 18 | 0 |
+
+Without the skill, Codex missed the filter state that is not in the URL, the generic delete confirmation, and the unlabeled search field, and it put color-only status and keyboard failures below its release blockers. With the skill, it read `SKILL.md` and the review references, tried to render the screen with a local headless browser as `visual-check.md` says, and, when the sandbox blocked the browser, wrote "Not visually verified". Both arms missed the off-grid spacing and the rerun button labeled "Submit". The run with the skill used about three times as many input tokens (273k, mostly cached, against 95k).
 
 ## Building a screen
 
@@ -69,5 +95,5 @@ The lesson for users: the visual check is the part of the skill that catches lay
 
 ## What was not measured
 
-- Codex: triggering and review mode will be run and added here.
+- Codex: only triggering and review mode; no build brief.
 - The other three briefs (webhook form, usage quota, members and roles), repeated runs, and blind preference judging by other people were not run.
