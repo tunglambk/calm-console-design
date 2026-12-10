@@ -19,6 +19,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - Measured results in `bench/results.md` and a summary in the README: triggering, review mode, and one build brief for Claude Code; triggering and review mode for Codex. Screenshots live on the `gh-pages` branch.
 - `bench/codex-triggers.mjs`: `--model`, `--effort`, several `--case` filters, the first error per case, and a stop when the usage limit is reached.
+- The skill description names cleaning up UI that looks generated (AI slop); four trigger cases were re-run against it.
 - From those results: each review finding gets its own row and severity; the agent must try every render option before it reports "not visually verified"; a warning that `Intl.DateTimeFormat` throws when `dateStyle` or `timeStyle` is combined with `timeZoneName`.
 
 ### Changed from the sources
