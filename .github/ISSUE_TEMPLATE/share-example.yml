@@ -1,0 +1,32 @@
+name: Share an example
+description: Share a real result made with the skill, for the examples gallery.
+labels: [example]
+body:
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent, version, and model
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: Screenshots and a short description. With and without the skill is ideal.
+    validations:
+      required: true
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Permission
+      options:
+        - label: I own this example and license it under Apache-2.0 for use in this repository and its documentation.
+          required: true
+        - label: It contains no private data (names, internal URLs, customer data, credentials).
+          required: true

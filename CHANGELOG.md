@@ -13,6 +13,8 @@ All notable changes to this project are documented here. The format follows [Kee
 - New references: `console-patterns.md` (tables, detail pages, status and lifecycle, forms, destructive actions, logs, permissions, localization, settings, overviews and quotas, navigation, feedback, loading), `api-contract.md` (display only what the API returns, error mapping, mocks from the contract, boundary rules), `accessibility.md` (a measurable minimum aligned with WCAG 2.2 AA), `visual-check.md` (desktop and phone screenshots with the tools at hand, or an explicit "not visually verified").
 - Evaluation harness (not part of the installed skill): 26 trigger cases for `claude plugin eval` in `evals/` (13 that must activate the skill, 13 that must not, across a React, a Vue, and a backend-only workspace); a Codex runner for the same cases; two starter apps; four quality briefs with API contracts and fixtures; a review fixture with 20 seeded defects, 5 decoys, and an answer key; a scoring rubric.
 
+- README with install for each agent, modes, limits, token cost, and how the skill is tested; issue templates (bad output, wrong trigger, pattern request, shared example), a pull request template, and a security policy.
+
 ### Changed from the sources
 
 - Target size follows WCAG 2.2 AA (24 by 24 CSS px); the 44px figure is the AAA criterion.

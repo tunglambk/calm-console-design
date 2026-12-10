@@ -1,0 +1,26 @@
+name: Pattern request
+description: Suggest a console pattern the skill should cover.
+labels: [pattern]
+body:
+  - type: markdown
+    attributes:
+      value: The scope is web consoles, admin panels, and internal tools. Requests for landing pages, marketing sites, or a specific framework are out of scope.
+  - type: textarea
+    id: situation
+    attributes:
+      label: The situation
+      description: Which screen or component, and what agents currently get wrong there.
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: The rule you propose
+      description: Written so an agent could check it. Include how to verify it.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: An example output, a screenshot, or a reference that shows why this matters.

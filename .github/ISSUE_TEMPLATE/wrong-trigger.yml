@@ -1,0 +1,33 @@
+name: Wrong trigger
+description: The skill activated when it should not have, or did not activate when it should have.
+labels: [trigger]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened
+      options:
+        - It activated, but the task was not console or admin UI work
+        - It did not activate for console or admin UI work
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent, version, and model
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt
+      description: The exact prompt. Remove anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Project context
+      description: What kind of repository it was (web app, backend service, CLI tool, ...).
+    validations:
+      required: true

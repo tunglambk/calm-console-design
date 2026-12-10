@@ -1,0 +1,55 @@
+name: Bad output
+description: The skill was used, but the UI it produced or the review it wrote was wrong.
+labels: [bad-output]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. Please remove anything private (company names, internal URLs, customer data) before posting.
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and version
+      placeholder: Claude Code 2.1.318, Codex 0.159.2, ...
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How the skill was installed
+      options: [skills CLI, Claude Code plugin, Manual copy]
+    validations:
+      required: true
+  - type: input
+    id: skill-version
+    attributes:
+      label: Skill version
+      description: From the `metadata.version` line in SKILL.md
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt
+      description: The exact prompt you gave the agent.
+    validations:
+      required: true
+  - type: textarea
+    id: stack
+    attributes:
+      label: Project stack
+      placeholder: React + Tailwind + a component library, Vue + CSS modules, ...
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What was wrong, and what you expected
+      description: Point to the rule in the skill that was missed or that caused the problem, if you can. Screenshots help.
+    validations:
+      required: true
