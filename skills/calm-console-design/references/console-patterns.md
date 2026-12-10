@@ -38,7 +38,7 @@ Patterns for the screens a console is made of. Read only the sections the curren
 - Bulk selection shows the count, and distinguishes "all on this page" from "all matching the filter".
 - Bulk actions report per-item outcomes ("7 deleted, 3 failed"), keep the failed items selected with their reasons, and offer a retry for the failures only.
 - A sticky header on long tables. Row height comes from the design file.
-- Decide the narrow-screen behavior explicitly: priority columns with horizontal scroll, or a stacked card per row.
+- Decide the narrow-screen behavior explicitly: priority columns with horizontal scroll, or a stacked card per row. Either way, the name and status of each row stay visible without scrolling sideways: pin the first column, or show the status next to the name.
 - If the data can go stale, show when it was last updated and how to refresh, or update live.
 
 **Avoid**

@@ -60,6 +60,7 @@ One concern at a time, so findings do not blur together. For each, the question 
 
 - Does density vary by zone with real space between groups, or is the layout monotone?
 - Do proportions (sidebar width, column ratios, content width) state a relationship you can name?
+- Is every spacing value on the project's grid (multiples of 4px, or the design file's scale)? List each off-grid value, such as 7px, 13px, or 22px, with its location.
 
 **E. States, polish, and motion**
 
@@ -72,10 +73,11 @@ One concern at a time, so findings do not blur together. For each, the question 
 - **Reinvention:** a clickable `<div>` instead of `<button>` or `<a>`; a from-scratch dropdown, dialog, or tooltip instead of the project's component or an accessible primitive; one-off class strings instead of the existing component; hardcoded colors instead of tokens. A hand-rolled control without keyboard, focus, and ARIA support is broken, not just inconsistent.
 - **Structural hacks:** negative margins undoing a parent's padding, escape-hatch `calc()`, absolute positioning to dodge layout.
 - **Content:** read every visible string as a user. Do the title, metrics, and copy tell one coherent story about one product?
+- **Button labels:** read every button, including form submits. Each names its action ("Rerun job", "Save changes"), never "Submit", "OK", or "Confirm".
 
 **G. Console patterns and data truth**
 
-- Tables: columns chosen for the task, numbers right-aligned with units, filters, sort, and page in the URL, and empty, no results, and error shown as different states.
+- Tables: columns chosen for the task, numbers right-aligned with units, filters, sort, and page in the URL, and empty, no results, and error shown as different states. At phone width the name and status of each row stay visible.
 - Detail pages: a header with name, status, and one primary action; copyable IDs; timestamps with absolute time and time zone.
 - Status: one component, every enum value mapped, unknown values safe, never color alone, polling stops at terminal states.
 - Forms: server errors on the right fields, double submit prevented, specific button verbs.

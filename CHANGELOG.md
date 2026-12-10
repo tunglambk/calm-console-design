@@ -2,6 +2,17 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-10
+
+Fixes for gaps the first test pass exposed.
+
+### Changed
+
+- Review mode checks that every button names its action instead of "Submit" or "OK", and lists spacing values that are off the project's grid. In testing, four of five review runs missed the first, and both Codex runs missed the second.
+- Tables keep each row's name and status visible at phone width: pin the first column or show the status next to the name. In testing, a horizontally scrolling table hid the status column on a phone.
+- `bench/README.md` describes the commands the published results used, for Claude Code and Codex, and what went wrong in our own runs: isolation, allowing the browser, checking that the page renders, and stopping preview servers.
+- The `quota-usage` trigger case gets a 420-second timeout; one run hit the 300-second limit.
+
 ## [1.0.0] - 2026-12-10
 
 First release.
@@ -32,4 +43,5 @@ First release.
 - Consistency within a product replaces "no two interfaces should look the same"; the "another AI would produce the same output" bar is dropped.
 - Monospace for IDs, hashes, URIs, and logs is no longer treated as a sign of generated UI.
 
+[1.0.1]: https://github.com/tunglambk/calm-console-design/releases/tag/v1.0.1
 [1.0.0]: https://github.com/tunglambk/calm-console-design/releases/tag/v1.0.0

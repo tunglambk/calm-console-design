@@ -3,7 +3,7 @@ name: calm-console-design
 description: Designs, builds, and reviews web UI for operational consoles, admin panels, dashboards, internal tools, SaaS apps, and other data-heavy web apps, covering resource tables, detail pages, forms, long-running task status, logs and events, quotas, settings, and permissions. Use when creating or changing screens or components in such an app, reviewing its UI, cleaning up UI that looks generated (AI slop), aligning screens with the project's design system and API contract, or checking accessibility and visual quality before handoff. Favors clarity, cross-screen consistency, and trustworthy status and numbers over novelty. Works with any framework or styling approach. Not for landing pages, marketing sites, brand campaigns, or terminal, CLI, or TUI output.
 license: Apache-2.0. Complete terms in LICENSE.txt
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   homepage: "https://github.com/tunglambk/calm-console-design"
 ---
 
