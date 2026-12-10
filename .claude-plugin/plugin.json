@@ -1,7 +1,7 @@
 {
   "name": "calm-console-design",
   "displayName": "Calm Console Design",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Designs, builds, and reviews web UI for consoles, admin panels, and internal tools: clear, consistent, and honest about state. Not for landing pages or terminal UIs.",
   "author": {
     "name": "tunglambk",

@@ -2,7 +2,9 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
-## [0.1.0] - Unreleased
+## [1.0.0] - 2026-12-10
+
+First release.
 
 ### Added
 
@@ -29,3 +31,5 @@ All notable changes to this project are documented here. The format follows [Kee
 - No entrance or staggered animation on data; one duration range for all transitions.
 - Consistency within a product replaces "no two interfaces should look the same"; the "another AI would produce the same output" bar is dropped.
 - Monospace for IDs, hashes, URIs, and logs is no longer treated as a sign of generated UI.
+
+[1.0.0]: https://github.com/tunglambk/calm-console-design/releases/tag/v1.0.0

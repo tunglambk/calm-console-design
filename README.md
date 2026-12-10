@@ -15,7 +15,7 @@ In Claude Code you can also install it as a plugin:
 /plugin install calm-console-design@calm-console-design
 ```
 
-> **Status:** 0.x, in testing before 1.0. Measured results for Claude Code and Codex are [below](#results).
+> **Status:** 1.0.0. Measured results for Claude Code and Codex are [below](#results).
 
 ## What it does
 
