@@ -130,7 +130,7 @@ Read the matching section of `references/console-patterns.md` when the screen ha
 ## 6. Verify before handoff
 
 1. Run the project's build, type check, linter, and tests if they exist.
-2. Check visually at a desktop width and a phone width, look at the images, fix what is wrong, and check again (`references/visual-check.md`). If nothing can render the UI, write "Not visually verified" in the handoff and list what to look at.
+2. Check visually at a desktop width and a phone width: open `references/visual-check.md` and try its options in order, look at the images, fix what is wrong, and check again. Layout bugs such as a sidebar that eats a phone screen or a clipped table column only show up here. Write "Not visually verified" in the handoff only after every option there has failed; say what you tried and list what to look at.
 3. Check the accessibility minimum in `references/accessibility.md`: contrast, keyboard, focus, labels, target size.
 4. Squint test: blur your eyes at the result. The hierarchy should survive and nothing should jump out harshly.
 5. Consistency: same components, tokens, density, and wording as the sibling screens and the design file.

@@ -195,6 +195,7 @@ Patterns for the screens a console is made of. Read only the sections the curren
 - Format numbers, currency, dates, relative times, lists, and plurals with the locale through `Intl` (NumberFormat, DateTimeFormat, RelativeTimeFormat, PluralRules, ListFormat) or the project's i18n library.
 - Never build sentences by joining strings; word order and plurals vary across languages. Use messages with placeholders.
 - Store and transmit times in UTC; display them in the user's time zone and say which zone.
+- `Intl.DateTimeFormat` throws a `TypeError` when `dateStyle` or `timeStyle` is combined with `timeZoneName` or another field option. Type checks do not catch it, and a formatter built at module load blanks the whole app. Use either the style options or the individual fields, and get the zone label from a separate formatter.
 - Money: amounts in minor units or decimals as the API defines, always with the currency code or symbol from the API.
 
 **Should**
