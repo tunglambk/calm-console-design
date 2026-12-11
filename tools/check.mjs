@@ -317,6 +317,19 @@ function checkManifests() {
 function checkVersions(plugin, skillData) {
   const versions = new Map();
   if (plugin?.version) versions.set('.claude-plugin/plugin.json', plugin.version);
+  const geminiFile = 'gemini-extension.json';
+  let gemini;
+  try {
+    gemini = JSON.parse(read(geminiFile));
+  } catch (e) {
+    error(`invalid JSON: ${e.message}`, geminiFile);
+  }
+  if (gemini) {
+    if (gemini.name !== plugin?.name) error(`name must equal the plugin name "${plugin?.name}"`, geminiFile);
+    if (!gemini.description) error('missing description', geminiFile);
+    if (gemini.version) versions.set(geminiFile, gemini.version);
+    else error('missing version', geminiFile);
+  }
   const skillVersion = skillData?.metadata?.version;
   if (skillVersion) versions.set(`${SKILL_DIR}/SKILL.md metadata.version`, skillVersion);
   else error('metadata.version is missing', `${SKILL_DIR}/SKILL.md`);

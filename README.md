@@ -15,7 +15,7 @@ In Claude Code you can also install it as a plugin:
 /plugin install calm-console-design@calm-console-design
 ```
 
-> **Status:** 1.0.1. Measured results for Claude Code and Codex are [below](#results).
+> **Status:** 1.0.2. Measured results for Claude Code and Codex are [below](#results).
 
 ## What it does
 
@@ -58,6 +58,14 @@ The [skills CLI](https://github.com/vercel-labs/skills) needs Node 22.20 or newe
 /plugin install calm-console-design@calm-console-design
 ```
 
+### Gemini CLI extension
+
+```bash
+gemini extensions install https://github.com/tunglambk/calm-console-design
+```
+
+The repository is also a Gemini CLI extension: `gemini-extension.json` at the root and the skill in `skills/`.
+
 ### Manual
 
 Copy the `skills/calm-console-design` folder:
@@ -72,6 +80,7 @@ Copy the `skills/calm-console-design` folder:
 
 - Plugin: `/plugin marketplace update calm-console-design`. Third-party marketplaces do not auto-update unless you turn it on.
 - Skills CLI: `npx skills check`, then `npx skills update`.
+- Gemini CLI extension: `gemini extensions update calm-console-design`.
 - Manual: copy the folder again.
 
 ## Use it

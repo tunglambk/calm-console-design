@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-11
+
+### Added
+
+- `gemini-extension.json` at the repository root, so the repository installs as a Gemini CLI extension (`gemini extensions install https://github.com/tunglambk/calm-console-design`) and can be listed in the Gemini CLI extensions gallery. `tools/check.mjs` keeps its name and version in step with the plugin.
+
 ## [1.0.1] - 2026-12-10
 
 Fixes for gaps the first test pass exposed.
@@ -43,5 +49,6 @@ First release.
 - Consistency within a product replaces "no two interfaces should look the same"; the "another AI would produce the same output" bar is dropped.
 - Monospace for IDs, hashes, URIs, and logs is no longer treated as a sign of generated UI.
 
+[1.0.2]: https://github.com/tunglambk/calm-console-design/releases/tag/v1.0.2
 [1.0.1]: https://github.com/tunglambk/calm-console-design/releases/tag/v1.0.1
 [1.0.0]: https://github.com/tunglambk/calm-console-design/releases/tag/v1.0.0
